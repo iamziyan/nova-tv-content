@@ -1,6 +1,30 @@
 {
-  "updated": "2026-11-28T13:50:05.486578Z",
+  "updated": "2026-11-28T21:29:43.250988Z",
   "news": [
+    {
+      "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f133/live/a42ff670-eb4a-11f1-867f-2ba50c8646d5.jpg"
+    },
+    {
+      "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
+      "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
+    },
+    {
+      "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Prime ministers have always chased audiences - but does the backlash over Max Balegde\u2019s video show Burnham\u2019s strategy has gone too far?",
+      "link": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf95/live/94958660-ea70-11f1-99b6-a35a62fa4264.jpg"
+    },
     {
       "title": "Argentina's bid to stop Falklands oil drilling rejected",
       "sub": "News",
@@ -10,52 +34,20 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
     },
     {
-      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
-      "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b20/live/d7c70ab0-eb21-11f1-99b6-a35a62fa4264.jpg"
+      "desc": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg"
     },
     {
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "title": "Swinney insists Scotland's NHS is safe despite hospital scandal",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f48/live/c26c94a0-eb21-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "title": "Woman, 21, dies in Staffordshire crash following police pursuit",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The crash happened on Friday just after 23:00 GMT on Rugeley Road in Hednesford.",
-      "link": "https://www.bbc.co.uk/news/articles/ckwy9rde8gyqo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba67/live/c22de780-eb2d-11f1-8c00-ff7035d56586.jpg"
-    },
-    {
-      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-      "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg"
-    },
-    {
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f0d/live/51e85220-eb10-11f1-874e-81d351dd336c.jpg"
-    },
-    {
-      "title": "Catherine's emotional cancer documentary strips away the stiff upper lip",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The Princess of Wales has made a documentary, Heal, describing her cancer experience in her own words.",
-      "link": "https://www.bbc.co.uk/news/articles/c6zxvy9j0wpjo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/daa6/live/05399b00-ea84-11f1-99a1-253766e7ad8b.jpg"
+      "desc": "The first minister urged people to attend medical appointments after a leaked report highlighted avoidable deaths at NHS Grampian.",
+      "link": "https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f59/live/5bfce680-eb39-11f1-b514-bbaea63b50f5.jpg"
     },
     {
       "title": "'I don't know what I'd do without it': Is this the end for Poundland?",
@@ -64,6 +56,14 @@
       "desc": "With baskets loaded full of bargains, shoppers at the much-loved chain tell the BBC the high street doesn't need more empty shops.",
       "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f327/live/896fe430-eb18-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f48/live/c26c94a0-eb21-11f1-99a1-253766e7ad8b.jpg"
     },
     {
       "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
@@ -90,12 +90,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4da6/live/634898f0-ea88-11f1-99b6-a35a62fa4264.jpg"
     },
     {
-      "title": "Flu cases are rising - should you get a vaccine now?",
+      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Amid a surge in influenza, health officials are urging people to get a vaccine - but what if you're young and healthy?",
-      "link": "https://www.bbc.co.uk/news/articles/cq8e018jyjngo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3258/live/437b0d00-eb1e-11f1-a094-5fdc692f3e33.jpg"
+      "desc": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+      "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d67/live/78face10-eb5b-11f1-9cf7-135cfa88f02c.jpg"
     }
   ],
   "trending": [
@@ -114,18 +114,18 @@
       "image": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg"
     },
     {
-      "title": "The Odyssey",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront th",
-      "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
-    },
-    {
       "title": "Street Fighter",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tourname",
       "image": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg"
+    },
+    {
+      "title": "The Odyssey",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront th",
+      "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
     },
     {
       "title": "Hexed",
@@ -135,18 +135,11 @@
       "image": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg"
     },
     {
-      "title": "The Mosquito Bowl",
+      "title": "Steps",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
-      "image": "https://image.tmdb.org/t/p/w500/uxYs0bNTF4XzM8LThJk2x3AJ0Iv.jpg"
-    },
-    {
-      "title": "The Social Reckoning",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Frances Haugen, a young Facebook engineer, enlists the help of Jeff Horwitz, a Wall Street Journal reporter, to go on a dangerous journey that ends up blowing t",
-      "image": "https://image.tmdb.org/t/p/w500/vWbEuI3LuFOGYZIxESLAmwFwtvr.jpg"
+      "desc": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up",
+      "image": "https://image.tmdb.org/t/p/w500/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg"
     },
     {
       "title": "Spider-Man: Brand New Day",
@@ -156,18 +149,25 @@
       "image": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
     },
     {
-      "title": "You Can See Everything",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What b",
-      "image": "https://image.tmdb.org/t/p/w500/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg"
-    },
-    {
       "title": "Way of the Warrior Kid",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to b",
       "image": "https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg"
+    },
+    {
+      "title": "You Can See Everything",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What b",
+      "image": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg"
+    },
+    {
+      "title": "The Mosquito Bowl",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
+      "image": "https://image.tmdb.org/t/p/w500/uxYs0bNTF4XzM8LThJk2x3AJ0Iv.jpg"
     }
   ],
   "photos": [
