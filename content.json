@@ -1,37 +1,85 @@
 {
-  "updated": "2026-11-29T11:24:33.881008Z",
+  "updated": "2026-11-29T19:28:02.564675Z",
   "news": [
     {
-      "title": "Israeli leadership rivals hold talks to break election deadlock",
+      "title": "DWP deploys extra staff with services still offline after cyber attack",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
+      "desc": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ef/live/2c353ff0-ea95-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "title": "Channel 4 hit with fresh criticism ahead of Huw Edwards documentary",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The decision to broadcast Huw Edwards - Guilty is 'deeply disappointing' the education secretary says.",
+      "link": "https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c400/live/ddab1280-ebff-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "title": "Man charged with 16-year-old girl's murder",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Milon Matubber is due before magistrates over the death of the teenager at a house in east London.",
+      "link": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0e2/live/f21b3420-ebf5-11f1-a13d-afbe46c7013a.jpg"
+    },
+    {
+      "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "\"Hello, Mummy. I love you so much\", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.",
+      "link": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb63/live/a8ab8480-ebef-11f1-a13d-afbe46c7013a.jpg"
+    },
+    {
+      "title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The revamp means teenagers can choose creative or technical options and drop some humanities subjects.",
+      "link": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5225/live/e1674410-ebe7-11f1-8b3e-2f7fe53d3e04.png"
+    },
+    {
+      "title": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The move comes despite a pledge from ex-prime minister Sir Keir Starmer to strip the peer of his title",
+      "link": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbc5/live/f8f7a8c0-ebee-11f1-a13d-afbe46c7013a.png"
+    },
+    {
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
       "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
     },
     {
-      "title": "Spaniards vote in general election with PM Sanchez in tight race",
+      "title": "Switzerland votes to ease strict arms export rules",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Millions of Spaniards are set to vote in the snap election, which was called eight months early by the country's prime minister.",
-      "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb34/live/d5db0500-ebd8-11f1-a094-5fdc692f3e33.jpg"
+      "desc": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg"
     },
     {
-      "title": "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
+      "title": "Antonelli wins in Qatar despite offering victory to Russell",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The disgraced former newsreader denies his Observer interview is part of a campaign to rehab his image.",
-      "link": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee7a/live/0b4bb910-eba1-11f1-b583-3144d5b440d1.jpg"
+      "desc": "Kimi Antonelli beats George Russell in a private Mercedes battle for victory in the Qatar after the Briton was delayed by car damage.",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c3pw4v8z9p2yo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f370/live/9b13c9f0-ec20-11f1-b11d-3991e70125bb.jpg"
     },
     {
-      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "title": "Scottish health watchdog reviewing death certificates at scandal-hit hospital",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
-      "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3391/live/9ada53f0-ebdf-11f1-99b6-a35a62fa4264.jpg"
+      "desc": "It said the incorrect cause of death was recorded for a patient who died during surgery.",
+      "link": "https://www.bbc.co.uk/news/articles/cmvg2qy03xn2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/171d/live/02eb8f30-ebeb-11f1-a13d-afbe46c7013a.jpg"
     },
     {
       "title": "'They just kept killing': Ex-president's murder trial re-opens memories of violent drug war",
@@ -42,60 +90,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg"
     },
     {
-      "title": "Actor and comedian Rosie O'Donnell 'in shock' after Russell Brand guilty verdict",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The actor and comedian Rosie O\u2019Donnell has told the BBC that she was \u201cin shock\u201d when she heard the Russell Brand verdict.",
-      "link": "https://www.bbc.co.uk/news/videos/c6vg2rjz7050o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd1e/live/ce3e5370-eb78-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "title": "The Beach Boys co-founder Mike Love dies aged 85",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
-      "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/713f/live/1ffb15b0-ebdb-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
       "title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
       "sub": "News",
       "kicker": "Top news",
       "desc": "The proportion of young women taking the pill has dropped over the past decade - and experts say the reasons are complex.",
       "link": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f9c/live/e8884040-ea76-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "title": "The backlash over 'fake' assistance dogs",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "More people are using medical assistance dogs - but it's creating tensions",
-      "link": "https://www.bbc.co.uk/news/articles/ck1l0e2rdyd1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9987/live/5a161540-ea61-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "title": "The Christmas menu 2026 makeover - from picky bits to pistachio tiramisu",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Vol-au-vents are back, tiramisu is rivalling trifle and lobster is no longer reserved for special occasions. From nostalgic party food to affordable luxury ingr",
-      "link": "https://www.bbc.co.uk/food/articles/cxe89zqpepvvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7458/live/37dfd2b0-ea73-11f1-a828-d384c0290f6b.jpg"
-    },
-    {
-      "title": "November to end with heavy rain but drought continues into winter for many",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The Met Office has issued yellow weather warnings for some western parts of the country into the new week.",
-      "link": "https://www.bbc.co.uk/weather/articles/c9j3klnnv4kyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d65c/live/c48e9190-ebe2-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "title": "More than 150,000 civil servants still chasing pensions a year after admin switch",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Adele Dolby, from Bradford, is among thousands still waiting to receive their civil service pension.",
-      "link": "https://www.bbc.co.uk/news/articles/cvlyj6ljk4y2o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bd2/live/afa0acf0-eb06-11f1-b597-e73909ac388b.jpg"
     }
   ],
   "trending": [
@@ -128,11 +128,11 @@
       "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
     },
     {
-      "title": "Clayface",
+      "title": "Hexed",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigur",
-      "image": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg"
+      "desc": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey o",
+      "image": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg"
     },
     {
       "title": "Spider-Man: Brand New Day",
@@ -142,18 +142,18 @@
       "image": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
     },
     {
-      "title": "Hexed",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey o",
-      "image": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg"
-    },
-    {
       "title": "The Mosquito Bowl",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
       "image": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg"
+    },
+    {
+      "title": "You Can See Everything",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What b",
+      "image": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg"
     },
     {
       "title": "Way of the Warrior Kid",
@@ -163,11 +163,11 @@
       "image": "https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg"
     },
     {
-      "title": "You Can See Everything",
+      "title": "The Social Reckoning",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What b",
-      "image": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg"
+      "desc": "Frances Haugen, a young Facebook engineer, enlists the help of Jeff Horwitz, a Wall Street Journal reporter, to go on a dangerous journey that ends up blowing t",
+      "image": "https://image.tmdb.org/t/p/w500/vWbEuI3LuFOGYZIxESLAmwFwtvr.jpg"
     }
   ],
   "photos": [
