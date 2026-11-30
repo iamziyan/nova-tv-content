@@ -1,13 +1,29 @@
 {
-  "updated": "2026-11-30T01:31:58.406563Z",
+  "updated": "2026-11-30T10:56:48.028448Z",
   "news": [
     {
-      "title": "Government to unveil 'once-in-a-generation' curriculum overhaul",
+      "title": "Watch: Spain's far right eyeing role in power for first time in 51 years",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Prime Minister Andy Burnham says the current education system in England is \"built for some but not all\".",
-      "link": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b4e/live/76ec7f10-ec2d-11f1-a116-1d5ead48141a.jpg"
+      "desc": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+      "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9d9/live/eca799e0-eca2-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "title": "Hospital whistleblowers say babies\u00a0\u2018still\u00a0at risk\u2019 after 79 potentially preventable deaths",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "One describes seeing unborn babies dying while their mothers waited for care at the hospitals in Leeds.",
+      "link": "https://www.bbc.co.uk/news/articles/cmq5v8e42j4jo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9961/live/e3498480-ebda-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c9e/live/cd15f170-ec67-11f1-a094-5fdc692f3e33.jpg"
     },
     {
       "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
@@ -18,34 +34,18 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ee4/live/23062040-ec32-11f1-8af5-9744093ca9e9.jpg"
     },
     {
-      "title": "DWP deploys extra staff with services still offline after cyber attack",
+      "title": "BBC Sound of 2027: Meet your new favourite artists",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
-      "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ef/live/2c353ff0-ea95-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "title": "Man charged with 16-year-old girl's murder",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Milon Matubber is due before magistrates over the death of the teenager at a house in east London.",
-      "link": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0e2/live/f21b3420-ebf5-11f1-a13d-afbe46c7013a.jpg"
-    },
-    {
-      "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "\"Hello, Mummy. I love you so much\", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.",
-      "link": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb63/live/a8ab8480-ebef-11f1-a13d-afbe46c7013a.jpg"
+      "desc": "The annual list tips the musicians who could become household names in the next 12 months.",
+      "link": "https://www.bbc.co.uk/news/articles/ck1wr39prelgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e50c/live/5c81e220-ea82-11f1-a094-5fdc692f3e33.jpg"
     },
     {
       "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Manchester City will make an official complaint about a number of key decisions in the loss to Arsenal. Were they right?",
+      "desc": "Manchester City will make an official complaint about a number of key decisions in their draw at Arsenal. Were they right?",
       "link": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a50/live/98d665a0-ec37-11f1-be29-e31c0c0834eb.jpg"
     },
@@ -58,12 +58,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01f4/live/5770a220-ea3d-11f1-9fc4-ef897a334b75.jpg"
     },
     {
-      "title": "Samaritans boss rejects calls to halt closures despite row with volunteers",
+      "title": "'Once-in-a-generation' curriculum overhaul to offer AI as GCSE subject",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The suicide prevention charity is set to close more than half of its 200 branches in the UK and Ireland.",
-      "link": "https://www.bbc.co.uk/news/articles/cm93rdv2237vo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4349/live/9f90c710-6924-11f0-af20-030418be2ca5.jpg"
+      "desc": "Prime Minister Andy Burnham says the current education system in England is \"built for some but not all\".",
+      "link": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b4e/live/76ec7f10-ec2d-11f1-a116-1d5ead48141a.jpg"
     },
     {
       "title": "Harry Styles fan injured after falling from balcony at concert",
@@ -71,23 +71,23 @@
       "kicker": "Top news",
       "desc": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
       "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee43/live/e511b200-ec35-11f1-99b6-a35a62fa4264.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23ae/live/c8be25b0-ec8b-11f1-99a1-253766e7ad8b.jpg"
     },
     {
-      "title": "Restrict sale of smart glasses 'before it's too late', say Lib Dems",
+      "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The party argues smart glasses should only be sold to blind or partially sighted people.",
-      "link": "https://www.bbc.co.uk/news/articles/cke893p1zz86o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3b6/live/05815dc0-ea55-11f1-b220-b9f21129b546.jpg"
+      "desc": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ef/live/2c353ff0-ea95-11f1-a094-5fdc692f3e33.jpg"
     },
     {
-      "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+      "title": "I've been in pain for years, but dentists won't touch my Turkey teeth",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
-      "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fb1/live/85706b60-ec1d-11f1-b11d-3991e70125bb.jpg"
+      "desc": "Dentists warn there's a lack of options for patients who have complications after treatment abroad.",
+      "link": "https://www.bbc.co.uk/news/articles/c6x297rx3nkeo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a063/live/e273e480-cd5b-11f1-b962-b7ff822cde72.jpg"
     },
     {
       "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
@@ -95,7 +95,7 @@
       "kicker": "Top news",
       "desc": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
       "link": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/544d/live/68897d80-e9a6-11f1-b880-15b494ba858d.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a6c/live/0902e760-ec9a-11f1-a094-5fdc692f3e33.jpg"
     }
   ],
   "trending": [
@@ -107,13 +107,6 @@
       "image": "https://image.tmdb.org/t/p/w500/1zqWkLwC1zLBBBtIWzmkmWeMWnT.jpg"
     },
     {
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Game",
-      "image": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg"
-    },
-    {
       "title": "Street Fighter",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
@@ -121,18 +114,11 @@
       "image": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg"
     },
     {
-      "title": "The Social Reckoning",
+      "title": "The Hunger Games: Sunrise on the Reaping",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "Frances Haugen, a young Facebook engineer, enlists the help of Jeff Horwitz, a Wall Street Journal reporter, to go on a dangerous journey that ends up blowing t",
-      "image": "https://image.tmdb.org/t/p/w500/vWbEuI3LuFOGYZIxESLAmwFwtvr.jpg"
-    },
-    {
-      "title": "The Odyssey",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront th",
-      "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
+      "desc": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Game",
+      "image": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg"
     },
     {
       "title": "Hexed",
@@ -142,11 +128,25 @@
       "image": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg"
     },
     {
-      "title": "The Mosquito Bowl",
+      "title": "Dune: Part Three",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
-      "image": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg"
+      "desc": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies r",
+      "image": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg"
+    },
+    {
+      "title": "The Odyssey",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront th",
+      "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
+    },
+    {
+      "title": "Clayface",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigur",
+      "image": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg"
     },
     {
       "title": "Spider-Man: Brand New Day",
@@ -156,18 +156,18 @@
       "image": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
     },
     {
-      "title": "You Can See Everything",
+      "title": "The Mosquito Bowl",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What b",
-      "image": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg"
+      "desc": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
+      "image": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg"
     },
     {
-      "title": "Way of the Warrior Kid",
+      "title": "The Hunchback, Soul of Paris",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to b",
-      "image": "https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg"
+      "desc": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
+      "image": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg"
     }
   ],
   "photos": [
