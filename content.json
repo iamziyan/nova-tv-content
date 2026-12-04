@@ -1,13 +1,37 @@
 {
-  "updated": "2026-12-04T08:50:45.520861Z",
+  "updated": "2026-12-04T17:40:16.533013Z",
   "news": [
     {
-      "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+      "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg"
+      "desc": "Benjamin Day is handed a life sentence for the \"horrific, premeditated\" murder of Maria Saceanu.",
+      "link": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe4e/live/7759fea0-c243-11f1-b2a8-994b2a5598cb.jpg"
+    },
+    {
+      "title": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Benjamin Day was obsessed with the US drama and smirked when police linked his crime to the show.",
+      "link": "https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d193/live/952da440-efed-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a2/live/0d5088d0-efca-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "title": "Watch: What we know about deadly accident at nuclear research centre in Sarov",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+      "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fa8/live/27791600-effc-11f1-99a1-253766e7ad8b.jpg"
     },
     {
       "title": "Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop",
@@ -15,7 +39,7 @@
       "kicker": "Top news",
       "desc": "Parcel thefts from doorsteps almost never results in an arrest, figures from police forces suggest.",
       "link": "https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79e5/live/87eb3c10-ef62-11f1-99a1-253766e7ad8b.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2484/live/e56c56a0-efce-11f1-99a1-253766e7ad8b.jpg"
     },
     {
       "title": "Watch: Packages stolen from doorways tracked by BBC",
@@ -26,76 +50,52 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0706/live/88310d20-efae-11f1-99b6-a35a62fa4264.jpg"
     },
     {
-      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
-      "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg"
+      "desc": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+      "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg"
     },
     {
-      "title": "Russell Brand lodges appeal after rape and sexual assault convictions",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The disgraced comedian was convicted in November and is currently serving his sentence at HMP Littlehey.",
-      "link": "https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4aa4/live/c3507390-ef14-11f1-ac3d-8f9cc99cd63e.jpg"
+      "desc": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg"
     },
     {
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "title": "Man, 28, denies killing politician Ann Widdecombe",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
-      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg"
+      "desc": "Joshua Kerry denies killing the former Conservative minister and preparing terrorist acts against politicians.",
+      "link": "https://www.bbc.co.uk/news/articles/cmpw4n9wyz2eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac8/live/962b3190-f002-11f1-8e99-17a57ee02872.jpg"
     },
     {
-      "title": "How 2026 became one of the most exceptional weather years in UK history \u2013 and what next year holds",
+      "title": "Girl dies after Channel small boat crossing attempt",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains",
-      "link": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a55/live/d8b92b60-ef1d-11f1-99a1-253766e7ad8b.jpg"
+      "desc": "The girl, believed to be of primary-school age, was airlifted to hospital but later pronounced dead.",
+      "link": "https://www.bbc.co.uk/news/articles/cx4gn01ypemno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b66/live/d2376260-efff-11f1-9413-21c989950c18.jpg"
     },
     {
-      "title": "David Jason says online allegations of being sexual predator are 'nasty and false'",
+      "title": "Chancellor confirms \u00a31.2bn miners' pension cash move",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The Only Fools and Horses star says he wants to \"put the record straight\" about online rumours, which are \"all lies\".",
-      "link": "https://www.bbc.co.uk/news/articles/c6x28yxye5eno?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29e4/live/7c8a9520-ef38-11f1-8877-c55f6d31b950.jpg"
+      "desc": "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\".",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf47/live/82a3cdd0-f002-11f1-99a1-253766e7ad8b.png"
     },
     {
-      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+      "title": "Celine Dion announces first UK concerts for eight years",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
-      "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg"
-    },
-    {
-      "title": "Number of billionaires hits record high, banking giant says",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
-      "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13f2/live/8c8ff0b0-ef7d-11f1-9a02-21b7fa3f7630.jpg"
-    },
-    {
-      "title": "Why are tech firms worried about our online security?",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "OpenAI, Anthropic, Microsoft and Google are among eight major tech firms calling for stronger encryption standards.",
-      "link": "https://www.bbc.co.uk/news/videos/c9rkgrxn0623o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/128b/live/6f247f40-ef24-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "title": "Taylor Swift addresses why she has not released photos of her wedding dress",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "\"I\u2019ve never heard anyone angrily demand of Travis: 'Show us your tux from the wedding!' 'Let\u2019s see! Let\u2019s see it!'\" the pop megastar said.",
-      "link": "https://www.bbc.co.uk/news/articles/c69vwx1rdx18o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f29a/live/3558a0e0-ef7c-11f1-9a02-21b7fa3f7630.jpg"
+      "desc": "The Canadian superstar recently made an acclaimed comeback after health problems.",
+      "link": "https://www.bbc.co.uk/news/articles/cm702lg869j1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af2e/live/e3578b20-eff4-11f1-94e8-f5fc2bd6120d.jpg"
     }
   ],
   "trending": [
@@ -104,7 +104,7 @@
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "image": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg"
+      "image": "https://image.tmdb.org/t/p/w500/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg"
     },
     {
       "title": "The Man with the Bag",
@@ -114,18 +114,18 @@
       "image": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg"
     },
     {
+      "title": "The Gallerist",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+      "image": "https://image.tmdb.org/t/p/w500/8NmtlvFCpnk4OrTYh5ooaQcgfOu.jpg"
+    },
+    {
       "title": "Dune: Part Three",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies r",
       "image": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg"
-    },
-    {
-      "title": "Street Fighter",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tourname",
-      "image": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg"
     },
     {
       "title": "Whalefall",
@@ -142,18 +142,11 @@
       "image": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
     },
     {
-      "title": "The Hunger Games: Sunrise on the Reaping",
+      "title": "Street Fighter",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Game",
-      "image": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg"
-    },
-    {
-      "title": "The Odyssey",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront th",
-      "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
+      "desc": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tourname",
+      "image": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg"
     },
     {
       "title": "Clayface",
@@ -163,11 +156,18 @@
       "image": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg"
     },
     {
-      "title": "Resident Evil",
+      "title": "The Odyssey",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-      "image": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg"
+      "desc": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront th",
+      "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
+    },
+    {
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Game",
+      "image": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg"
     }
   ],
   "photos": [
