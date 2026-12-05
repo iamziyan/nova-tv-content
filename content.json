@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-05T00:33:23.034446Z",
+  "updated": "2026-12-05T08:43:44.153245Z",
   "news": [
+    {
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9107/live/27d32010-f000-11f1-8e99-17a57ee02872.png"
+    },
+    {
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg"
+    },
+    {
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
+    },
     {
       "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
       "sub": "News",
@@ -10,129 +42,69 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe4e/live/7759fea0-c243-11f1-b2a8-994b2a5598cb.jpg"
     },
     {
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a2/live/0d5088d0-efca-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "title": "Watch: What we know about deadly accident at nuclear research centre in Sarov",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
-      "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fa8/live/27791600-effc-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "title": "Moscow's claims of Burnham-Macron call 'a new low', say UK and France",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-      "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg"
-    },
-    {
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b0b/live/6dbf5800-f037-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Trump said the pilot \"is in great shape\" but that \"nobody knows exactly what happened to the plane\".",
+      "desc": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
       "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg"
-    },
-    {
-      "title": "Anthony Zurcher: Trump's total backing for Nvidia's boss comes with stark political risk",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The president\u2019s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
-      "link": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/138a/live/c34ae4b0-f019-11f1-9198-bb1a645c2481.jpg"
-    },
-    {
-      "title": "Man, 28, denies killing politician Ann Widdecombe",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Joshua Kerry denies killing the former Conservative minister and preparing terrorist acts against politicians.",
-      "link": "https://www.bbc.co.uk/news/articles/cmpw4n9wyz2eo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac8/live/962b3190-f002-11f1-8e99-17a57ee02872.jpg"
-    },
-    {
-      "title": "Chancellor confirms \u00a31.2bn miners' pension cash move",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\".",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8798/live/0937b250-f024-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "title": "Trump posthumously pardons jazz legend Billie Holiday",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
-      "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7894/live/bc05e610-f027-11f1-baaf-215dc37ff506.jpg"
-    },
-    {
-      "title": "Girl dies after Channel small boat crossing attempt",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The girl, believed to be of primary-school age, was airlifted to hospital but later pronounced dead.",
-      "link": "https://www.bbc.co.uk/news/articles/cx4gn01ypemno?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b66/live/d2376260-efff-11f1-9413-21c989950c18.jpg"
     },
     {
       "title": "Woman claims \u00a312m lottery prize six months after ticket thrown in bin",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Kath Main's winning ticket was accidentally thrown away before a six-month investigation confirmed her claim",
+      "desc": "Kath Main's winning ticket was accidentally thrown away before a six-month investigation confirmed her claim.",
       "link": "https://www.bbc.co.uk/news/articles/ckdd1g1l4zg4o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ff2/live/dbb26f80-f020-11f1-b5c0-67be8ccceb6a.jpg"
+    },
+    {
+      "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Taylor Swift, Wayne Rooney and Count Binface were among the other viral highlights from the last 12 months.",
+      "link": "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3d/live/8cea8c90-e434-11f1-99a1-253766e7ad8b.png"
+    },
+    {
+      "title": "Meet the face behind a viral AI chatbot",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
+      "link": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37ae/live/9c1f5eb0-f01f-11f1-a094-5fdc692f3e33.png"
+    },
+    {
+      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
+      "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30e5/live/091f2110-efff-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+      "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3fc/live/9fe6d8b0-eff8-11f1-94e8-f5fc2bd6120d.jpg"
+    },
+    {
+      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Greta Otteson\u2019s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
+      "link": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d4f/live/d70e99b0-f00f-11f1-b798-c3540079c0bd.jpg"
     }
   ],
   "trending": [
-    {
-      "title": "The Gallerist",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
-      "image": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg"
-    },
-    {
-      "title": "Whalefall",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm wh",
-      "image": "https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg"
-    },
     {
       "title": "Avengers: Doomsday",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "image": "https://image.tmdb.org/t/p/w500/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg"
-    },
-    {
-      "title": "Spider-Man: Brand New Day",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a change in Pe",
-      "image": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
-    },
-    {
-      "title": "Street Fighter",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tourname",
-      "image": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg"
     },
     {
       "title": "The Man with the Bag",
@@ -142,25 +114,18 @@
       "image": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg"
     },
     {
-      "title": "The Hunger Games: Sunrise on the Reaping",
+      "title": "Whalefall",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Game",
-      "image": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg"
+      "desc": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm wh",
+      "image": "https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg"
     },
     {
       "title": "Dune: Part Three",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies r",
-      "image": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg"
-    },
-    {
-      "title": "You Can See Everything",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What b",
-      "image": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg"
+      "image": "https://image.tmdb.org/t/p/w500/glt0v4I89rMWstDNCaFXc5SNyO1.jpg"
     },
     {
       "title": "Clayface",
@@ -168,6 +133,41 @@
       "kicker": "Trending",
       "desc": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigur",
       "image": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg"
+    },
+    {
+      "title": "Street Fighter",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tourname",
+      "image": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg"
+    },
+    {
+      "title": "Spider-Man: Brand New Day",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a change in Pe",
+      "image": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
+    },
+    {
+      "title": "The Odyssey",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront th",
+      "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
+    },
+    {
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Game",
+      "image": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg"
+    },
+    {
+      "title": "The Gallerist",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+      "image": "https://image.tmdb.org/t/p/w500/lIrmYVx85Xq2AeGZkZyqcMvO5Pv.jpg"
     }
   ],
   "photos": [
