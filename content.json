@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-05T17:42:23.793279Z",
+  "updated": "2026-12-05T23:45:24.230760Z",
   "news": [
+    {
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
+    },
     {
       "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
       "sub": "News",
@@ -10,36 +18,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc3a/live/37446e00-f0be-11f1-99b6-a35a62fa4264.jpg"
     },
     {
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "title": "Man Utd game goes ahead after fan protest blocked team bus",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Traffo",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c63a/live/f506ce40-f0ca-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
-      "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9107/live/27d32010-f000-11f1-8e99-17a57ee02872.png"
-    },
-    {
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
+      "desc": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+      "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg"
     },
     {
       "title": "After the Burnham bounce, is this week the government's first wobble?",
@@ -50,12 +34,20 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed1a/live/900c6470-f005-11f1-99b6-a35a62fa4264.jpg"
     },
     {
-      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "title": "Two men die in Channel crossing after girl's death",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
-      "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4297/live/e9293c20-f011-11f1-b798-c3540079c0bd.png"
+      "desc": "Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.",
+      "link": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/006f/live/3a296f20-f006-11f1-9c9e-5f99ba2fa060.jpg"
+    },
+    {
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg"
     },
     {
       "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
@@ -96,22 +88,30 @@
       "desc": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
       "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3fc/live/9fe6d8b0-eff8-11f1-94e8-f5fc2bd6120d.jpg"
+    },
+    {
+      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+      "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71c9/live/8e920a30-efe9-11f1-99b6-a35a62fa4264.jpg"
     }
   ],
   "trending": [
-    {
-      "title": "Avengers: Doomsday",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "image": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg"
-    },
     {
       "title": "Clayface",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigur",
       "image": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg"
+    },
+    {
+      "title": "Avengers: Doomsday",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+      "image": "https://image.tmdb.org/t/p/w500/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg"
     },
     {
       "title": "The Man with the Bag",
@@ -121,18 +121,18 @@
       "image": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg"
     },
     {
-      "title": "Dune: Part Three",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies r",
-      "image": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg"
-    },
-    {
       "title": "Whalefall",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm wh",
       "image": "https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg"
+    },
+    {
+      "title": "Dune: Part Three",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies r",
+      "image": "https://image.tmdb.org/t/p/w500/gknAq4pAuToh1Aq5CJfVkGQkExT.jpg"
     },
     {
       "title": "Spider-Man: Brand New Day",
@@ -149,18 +149,18 @@
       "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
     },
     {
-      "title": "The Gallerist",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
-      "image": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg"
-    },
-    {
       "title": "Street Fighter",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tourname",
       "image": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg"
+    },
+    {
+      "title": "The Gallerist",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+      "image": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg"
     },
     {
       "title": "The Hunger Games: Sunrise on the Reaping",
