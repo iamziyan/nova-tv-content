@@ -1,61 +1,45 @@
 {
-  "updated": "2026-12-06T05:29:29.182364Z",
+  "updated": "2026-12-06T14:38:44.823459Z",
   "news": [
     {
-      "title": "US military executes Fort Hood attacker by firing squad",
+      "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
+      "desc": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
+      "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbff/live/5360b8a0-f163-11f1-99a1-253766e7ad8b.jpg"
     },
     {
-      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "title": "Business secretary warns against laws to slow AI development",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Nidal Hasan has been executed by the US military firing squad 17 years after he killed 13 unarmed personnel at the Ford Hood army base.",
-      "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0404/live/58bda5e0-f11f-11f1-99b6-a35a62fa4264.jpg"
+      "desc": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+      "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/80f1/live/60bba8c0-f168-11f1-99b6-a35a62fa4264.jpg"
     },
     {
-      "title": "Chaos and confusion at the Man United game that almost didn't happen",
+      "title": "Police probe part of Lucy Letby investigation",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry t",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b8c/live/543f0d50-f0f8-11f1-9ead-8bd38ce17237.jpg"
+      "desc": "The Met Police are asked to look at one \"specific aspect\" of the original Lucy Letby investigation.",
+      "link": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad06/live/b2b1eb80-3892-11ef-b612-21c9c8956b53.jpg"
     },
     {
-      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "title": "Two men arrested after girl dies crossing Channel",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
-      "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d53/live/7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg"
+      "desc": "Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Police says.",
+      "link": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1842/live/8e812080-f179-11f1-99b6-a35a62fa4264.jpg"
     },
     {
-      "title": "Surfer dies in shark attack in eastern Australia",
+      "title": "One year on from Bondi Beach shooting, Australia remembers",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
-      "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg"
-    },
-    {
-      "title": "Watch: What we know about attack on Pakistan mine",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
-      "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c0f/live/0be493b0-f0f1-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "title": "Two men die in Channel crossing after girl's death",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.",
-      "link": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/006f/live/3a296f20-f006-11f1-9c9e-5f99ba2fa060.jpg"
+      "desc": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+      "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e2d/live/0d7dc120-f17c-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "title": "I let an AI agent organise my life and it became weirdly protective of me",
@@ -66,36 +50,52 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ad/live/45b1abd0-efef-11f1-94e8-f5fc2bd6120d.jpg"
     },
     {
-      "title": "'Letby doc court claim probe' and Burnham's 'undisclosed' Man City meetings",
+      "title": "Meet the teenager balancing Disney fame with a pop breakthrough",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Several of the papers look at a police investigation into \u201capparent inconsistencies\" in evidence given at Lucy Letby\u2019s trial.",
-      "link": "https://www.bbc.co.uk/news/articles/cmrlg44gd28do?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e6e8/live/28200c10-f107-11f1-a6a6-b79a3ea5bc49.jpg"
+      "desc": "The singer's had a meteoric rise since almost pulling out of Junior Eurovision with illness in 2022.",
+      "link": "https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f0fa/live/e7ac5540-ef02-11f1-bad7-0745fecd5ac2.jpg"
     },
     {
-      "title": "After the Burnham bounce, is this week the government's first wobble?",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "After the delay to the decision on Rosebank oil field, some are wondering if Burnham has the appetite for the tough stuff, writes Laura Kuenssberg",
-      "link": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed1a/live/900c6470-f005-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "title": "The battle to boost children's speaking skills in the age of screens",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The government says oracy should be the foundation of every lesson in English schools.",
-      "link": "https://www.bbc.co.uk/news/articles/ck987pe8y623o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7118/live/ac5eed40-efd9-11f1-a14b-41252eb5a417.jpg"
-    },
-    {
-      "title": "Hits, misses and hidden gems - the games that made 2026",
+      "title": "The games that made 2026 and the ones you might have missed",
       "sub": "News",
       "kicker": "Top news",
       "desc": "These are the games that caught our attention, and what they told us about the wider video game industry.",
       "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c16/live/22a28cc0-f172-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+      "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d53/live/7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "title": "Slopaganda, human and mogging - what we can read into the words of the year",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Choosing the word of the year is \"something you\u2019re always thinking about\", says an editor from Oxford English Dictionary.",
+      "link": "https://www.bbc.co.uk/news/articles/c3ewv8e1q2evo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4477/live/9524f610-f00b-11f1-8975-399a36592ce4.jpg"
+    },
+    {
+      "title": "Why 'housefishing' is making it harder for renters in New York to find a home",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or g",
+      "link": "https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a933/live/529a6440-f017-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
+      "link": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b9d/live/32ebeb40-f16c-11f1-99b6-a35a62fa4264.jpg"
     }
   ],
   "trending": [
@@ -125,7 +125,7 @@
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies r",
-      "image": "https://image.tmdb.org/t/p/w500/gknAq4pAuToh1Aq5CJfVkGQkExT.jpg"
+      "image": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg"
     },
     {
       "title": "Whalefall",
@@ -149,6 +149,13 @@
       "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
     },
     {
+      "title": "Street Fighter",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tourname",
+      "image": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg"
+    },
+    {
       "title": "The Gallerist",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
@@ -161,13 +168,6 @@
       "kicker": "Trending",
       "desc": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Game",
       "image": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg"
-    },
-    {
-      "title": "Street Fighter",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tourname",
-      "image": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg"
     }
   ],
   "photos": [
