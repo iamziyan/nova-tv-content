@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-06T14:38:44.823459Z",
+  "updated": "2026-12-06T22:13:12.903986Z",
   "news": [
+    {
+      "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1fe/live/03b2f6a0-f1b9-11f1-99b6-a35a62fa4264.jpg"
+    },
     {
       "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
       "sub": "News",
@@ -31,7 +39,31 @@
       "kicker": "Top news",
       "desc": "Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Police says.",
       "link": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1842/live/8e812080-f179-11f1-99b6-a35a62fa4264.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a8b/live/d606d8a0-f1ba-11f1-b2b8-1bfbd6abcda4.jpg"
+    },
+    {
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg"
+    },
+    {
+      "title": "Kevin Godley: 10cc star and music video pioneer dies aged 81",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "He won international acclaims for songs like I'm Not in Love; and videos for U2 and Duran Duran.",
+      "link": "https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c474/live/9df78050-f1af-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
+      "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7d73/live/01c5a560-f194-11f1-b30f-27f96ceff6c8.jpg"
     },
     {
       "title": "One year on from Bondi Beach shooting, Australia remembers",
@@ -42,60 +74,28 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e2d/live/0d7dc120-f17c-11f1-99b6-a35a62fa4264.jpg"
     },
     {
+      "title": "Body of missing child found in pond, say police",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The child's death is being treated as unexplained but not suspicious, says Surrey Police.",
+      "link": "https://www.bbc.co.uk/news/articles/c98r74lknvmgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e389/live/f139f140-f19a-11f1-83d1-754153def42c.jpg"
+    },
+    {
+      "title": "Gambian president wins third term in tight election",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+      "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f076/live/6c6ddc00-f19b-11f1-83d1-754153def42c.jpg"
+    },
+    {
       "title": "I let an AI agent organise my life and it became weirdly protective of me",
       "sub": "News",
       "kicker": "Top news",
       "desc": "Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.",
       "link": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ad/live/45b1abd0-efef-11f1-94e8-f5fc2bd6120d.jpg"
-    },
-    {
-      "title": "Meet the teenager balancing Disney fame with a pop breakthrough",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The singer's had a meteoric rise since almost pulling out of Junior Eurovision with illness in 2022.",
-      "link": "https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f0fa/live/e7ac5540-ef02-11f1-bad7-0745fecd5ac2.jpg"
-    },
-    {
-      "title": "The games that made 2026 and the ones you might have missed",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "These are the games that caught our attention, and what they told us about the wider video game industry.",
-      "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c16/live/22a28cc0-f172-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
-      "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d53/live/7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "title": "Slopaganda, human and mogging - what we can read into the words of the year",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Choosing the word of the year is \"something you\u2019re always thinking about\", says an editor from Oxford English Dictionary.",
-      "link": "https://www.bbc.co.uk/news/articles/c3ewv8e1q2evo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4477/live/9524f610-f00b-11f1-8975-399a36592ce4.jpg"
-    },
-    {
-      "title": "Why 'housefishing' is making it harder for renters in New York to find a home",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or g",
-      "link": "https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a933/live/529a6440-f017-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
-      "link": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b9d/live/32ebeb40-f16c-11f1-99b6-a35a62fa4264.jpg"
     }
   ],
   "trending": [
@@ -128,13 +128,6 @@
       "image": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg"
     },
     {
-      "title": "Whalefall",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm wh",
-      "image": "https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg"
-    },
-    {
       "title": "Spider-Man: Brand New Day",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
@@ -142,18 +135,18 @@
       "image": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
     },
     {
+      "title": "Whalefall",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm wh",
+      "image": "https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg"
+    },
+    {
       "title": "The Odyssey",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront th",
       "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
-    },
-    {
-      "title": "Street Fighter",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tourname",
-      "image": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg"
     },
     {
       "title": "The Gallerist",
@@ -168,6 +161,13 @@
       "kicker": "Trending",
       "desc": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Game",
       "image": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg"
+    },
+    {
+      "title": "Street Fighter",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tourname",
+      "image": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg"
     }
   ],
   "photos": [
