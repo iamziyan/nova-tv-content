@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-16T04:55:46.689196Z",
+  "updated": "2026-12-16T15:47:34.003458Z",
   "news": [
+    {
+      "title": "Katie Razzall: The new \u00a3150 fee for the BBC will be a tough sell",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.",
+      "link": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg"
+    },
     {
       "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
       "sub": "News",
@@ -10,92 +18,84 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22f/live/9d26c050-f7e5-11f1-a11e-7d1d67700488.jpg"
     },
     {
-      "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc7d/live/98d9c9f0-f8cd-11f1-9c22-6372077a69e0.jpg"
+      "desc": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+      "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/811b/live/09501600-f91c-11f1-82c0-4df17a7fd7e0.jpg"
     },
     {
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "title": "Tommy Robinson given suspended jail sentence for harassing journalists",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg"
+      "desc": "Robinson used \"bully-boy, intimidatory tactics\" to frighten reporters Andrew Young and Jacob Dirnhuber.",
+      "link": "https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3252/live/1def42d0-f952-11f1-a177-cdd300155b36.jpg"
     },
     {
-      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "title": "Burnham warns AI-led cyber attacks could target bank accounts",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
-      "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/211b/live/d8a80ed0-f8a9-11f1-94a5-a7bbb50a8a75.jpg"
+      "desc": "The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.",
+      "link": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/95d4/live/0596ed80-f93b-11f1-a177-cdd300155b36.jpg"
     },
     {
-      "title": "Tesco plans grocery deliveries by drone",
+      "title": "Banksy reveals he's behind 'humorous' new artwork in Wales",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
-      "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90c7/live/dc3c7570-f883-11f1-9aef-8f395e25563d.jpg"
+      "desc": "The artwork, which Banksy has named \"the office party\", has appeared in Skinner Street in Newport.",
+      "link": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b3d/live/1523d900-f965-11f1-aa4a-73337801dd7a.png"
     },
     {
-      "title": "US immigration agent charged with murder over Alex Pretti shooting",
+      "title": "Clashes erupt in Beirut amid Hezbollah crackdown threat",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of  Pretti, a US citizen, whose death sparked nationwide protests.",
-      "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1190/live/aa8fc810-f8d8-11f1-8709-8773894d26e4.jpg"
+      "desc": "As the government in Lebanon vows to disarm Hezbollah, the militia and political party has been mobilising its supporters, sparking street protests in the capit",
+      "link": "https://www.bbc.co.uk/news/videos/cwkgr51gxm90o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2632/live/144b34e0-f8b8-11f1-a11e-7d1d67700488.jpg"
     },
     {
-      "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+      "title": "Man who plotted terror attacks jailed for 20 years",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
-      "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aefe/live/e87293d0-f8b8-11f1-a177-cdd300155b36.jpg"
+      "desc": "Ilyas Akhtar's preparations had \"reached an advanced stage and were near completion\", a court hears.",
+      "link": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/871e/live/df66ba40-f8fa-11f1-adb8-0dd6a3164cbe.jpg"
     },
     {
-      "title": "Harry and Meghan share Christmas card with Archie and Lilibet at their home",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.",
-      "link": "https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd6a/live/53e235c0-f897-11f1-bf9a-b5a2f62eb40e.jpg"
+      "desc": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+      "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg"
     },
     {
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "title": "Landlords who fail to fix properties face fast-track seizure",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg"
+      "desc": "Fast-track compulsory purchase orders will form part of Andy Burnham's 10-year plan, due to be published on Thursday.",
+      "link": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd00/live/32b9c500-f93e-11f1-a1cb-233952900ca7.jpg"
     },
     {
-      "title": "Mother of Henry Nowak's killer to be deported on 9 January",
+      "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.",
-      "link": "https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f63d/live/8fe0dc80-5aa8-11f1-b277-cd187c78657d.jpg"
+      "desc": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
+      "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c3c/live/eae80360-f936-11f1-a6e4-e9bb739c70df.jpg"
     },
     {
-      "title": "Grooming gang victim 'prosecuted rather than protected', inquiry hears",
+      "title": "How the BBC licence fee will change",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "A grooming gang victim says she was \"raped more times than she can count\"",
-      "link": "https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c7ed/live/ba7892d0-4adc-11f0-a4de-4daf16cf49db.jpg"
-    },
-    {
-      "title": "Pre-Christmas Tube strikes called off after talks",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union.",
-      "link": "https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7823/live/4c2a6b90-f8ba-11f1-906a-7134ca70d12f.jpg"
+      "desc": "The annual cost will be reduced but all households will be required to pay, under an overhauled system.",
+      "link": "https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea58/live/8e00f6c0-f94a-11f1-8195-9b194497d3ab.png"
     }
   ],
   "trending": [
@@ -111,7 +111,7 @@
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies r",
-      "image": "https://image.tmdb.org/t/p/w500/glt0v4I89rMWstDNCaFXc5SNyO1.jpg"
+      "image": "https://image.tmdb.org/t/p/w500/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg"
     },
     {
       "title": "Bad Day",
@@ -128,11 +128,25 @@
       "image": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
     },
     {
+      "title": "Proxies",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "image": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg"
+    },
+    {
       "title": "I Play Rocky",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unles",
       "image": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg"
+    },
+    {
+      "title": "Wildwood",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desp",
+      "image": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg"
     },
     {
       "title": "Paper Tiger",
@@ -149,25 +163,11 @@
       "image": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg"
     },
     {
-      "title": "Wildwood",
+      "title": "How to Rob a Bank",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desp",
-      "image": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg"
-    },
-    {
-      "title": "The Odyssey",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront th",
-      "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
-    },
-    {
-      "title": "Proxies",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-      "image": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg"
+      "desc": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI ",
+      "image": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg"
     }
   ],
   "photos": [
