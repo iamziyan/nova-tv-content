@@ -1,13 +1,29 @@
 {
-  "updated": "2026-12-17T20:19:32.418124Z",
+  "updated": "2026-12-17T23:44:57.509411Z",
   "news": [
     {
-      "title": "Burnham promises to scrap Lords in policy-packed 10-year plan",
+      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The PM says he is confident he can address concerns raised by the Palace about plans to replace the Lords with an elected senate.",
+      "desc": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
       "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "What's in the prime minister's plan?",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
+      "link": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6220/live/fe74ac80-fa21-11f1-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg"
     },
     {
       "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
@@ -58,12 +74,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27b2/live/ffcb0500-fa32-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
-      "title": "US population grows at lowest rate since records began, as more people leave than enter",
+      "title": "Medics viewed tiger attack victim's body without permission, inquest told",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "New US Census Bureau data covers a 12-month period during which President Trump has carried out an immigration crackdown.",
-      "link": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4eb7/live/ddd8b700-fa49-11f1-b462-6bbda1ac84cb.jpg"
+      "desc": "William Chapman, 24, was killed after climbing into a tiger enclosure at Yorkshire Wildlife Park.",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64bb/live/ba74d110-fa33-11f1-9ac5-d55a3ed42023.jpg"
     },
     {
       "title": "Sicily to offer \u20ac500 a month to stop young people leaving",
@@ -74,28 +90,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/224b/live/890139e0-fa2c-11f1-89f2-4ff09550d950.jpg"
     },
     {
-      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+      "title": "British equestrian stars 'blindsided' by Brisbane 2032 decision",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
-      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aad6/live/b107da70-fa22-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "Will PM's 10-year plan build more council homes in England?",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Prime Minister Andy Burnham has unveiled his 10-year plan, including a scheme to invest \u00a360bn in social and affordable housing over the next decade.",
-      "link": "https://www.bbc.co.uk/news/videos/c6z0kkn8e8kmo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bcb/live/bfe4c920-fa47-11f1-9e1b-4d8e13ed65dd.jpg"
+      "desc": "British equestrian stars tell BBC Sport they are \"worried\" that the sport's disciplines have missed out on an automatic spot at the Brisbane 2032 Olympics.",
+      "link": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b206/live/5a1590d0-fa4b-11f1-9e1b-4d8e13ed65dd.jpg"
     }
   ],
   "trending": [
@@ -142,6 +142,13 @@
       "image": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg"
     },
     {
+      "title": "Avengers: Doomsday World Premiere",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans, ",
+      "image": "https://image.tmdb.org/t/p/w500/fayItKZbAVYe5hU0K3nza6RcKHO.jpg"
+    },
+    {
       "title": "Paper Tiger",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
@@ -149,25 +156,18 @@
       "image": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg"
     },
     {
-      "title": "Wildwood",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desp",
-      "image": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg"
-    },
-    {
-      "title": "Clayface",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigur",
-      "image": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg"
-    },
-    {
       "title": "The Odyssey",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront th",
       "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
+    },
+    {
+      "title": "Wildwood",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desp",
+      "image": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg"
     }
   ],
   "photos": [
