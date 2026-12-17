@@ -1,37 +1,77 @@
 {
-  "updated": "2026-12-17T15:56:53.723551Z",
+  "updated": "2026-12-17T20:19:32.418124Z",
   "news": [
     {
-      "title": "Watch: Key measures in Burnham's 10-year plan",
+      "title": "Burnham promises to scrap Lords in policy-packed 10-year plan",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The BBC's chief political correspondent Henry Zeffman explains what some of the key measures of the 10-year plan are.",
-      "link": "https://www.bbc.co.uk/news/videos/cm4gnnk650xgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8792/live/786d9780-fa28-11f1-857b-116d6e26972c.jpg"
+      "desc": "The PM says he is confident he can address concerns raised by the Palace about plans to replace the Lords with an elected senate.",
+      "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Analysis: Burnham's plan felt like the launch of a personal manifesto",
+      "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The plan includes an eye-catching pledge to abolish the Lords but little detail on how powers will be devolved from Westminster.",
-      "link": "https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a233/live/f5728f30-fa1c-11f1-b462-6bbda1ac84cb.jpg"
+      "desc": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
+      "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"
     },
     {
-      "title": "What's in the prime minister's 10-year plan?",
+      "title": "How MI5 stopped an Iran 'assassination' plot in London",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
-      "link": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6220/live/fe74ac80-fa21-11f1-b462-6bbda1ac84cb.jpg"
+      "desc": "Mostafa Sepahvand, 41, and Farhad Javadi Manesh, 46, were convicted of assisting Iran's Islamic Revolutionary Guard Corps in the UK.",
+      "link": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/066a/live/44ec2690-fa2f-11f1-83aa-1be806eb3ef7.png"
     },
     {
-      "title": "Watch: BBC presses PM following plan announcement",
+      "title": "Medical experts submit new report to challenge Letby appeal evidence",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The prime minister announced a raft of plans his government aims to achieve within 10 years.",
-      "link": "https://www.bbc.co.uk/news/videos/cm20vv157qxeo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b004/live/de06b690-fa22-11f1-b462-6bbda1ac84cb.jpg"
+      "desc": "The Criminal Cases Review Commission is examining Letby's application for an appeal against her convictions.",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/deba/live/55d32ad0-fa0c-11f1-9bd3-41cc38a77406.jpg"
+    },
+    {
+      "title": "Flu warning ahead of Christmas parties",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned",
+      "link": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae4f/live/78ffeda0-fa42-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+      "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8809/live/ea58a180-fa2f-11f1-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "title": "Fiona Harvey denies antisemitic harassment of lawyer",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Fiona Harvey has pleaded not guilty to racially and religiously motivated harrassment.",
+      "link": "https://www.bbc.co.uk/news/articles/c38x00rw0qvxo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27b2/live/ffcb0500-fa32-11f1-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "title": "US population grows at lowest rate since records began, as more people leave than enter",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "New US Census Bureau data covers a 12-month period during which President Trump has carried out an immigration crackdown.",
+      "link": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4eb7/live/ddd8b700-fa49-11f1-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "title": "Sicily to offer \u20ac500 a month to stop young people leaving",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+      "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/224b/live/890139e0-fa2c-11f1-89f2-4ff09550d950.jpg"
     },
     {
       "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
@@ -50,52 +90,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aad6/live/b107da70-fa22-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Flu warning ahead of Christmas parties",
+      "title": "Will PM's 10-year plan build more council homes in England?",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned",
-      "link": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97e5/live/99a79860-fa19-11f1-a380-ff5aea4ad335.jpg"
-    },
-    {
-      "title": "US population sees sharp decline in growth as more leave country than enter",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The revelation comes in new US Census Bureau data released on Thursday, which covers the 12 months to July 2026.",
-      "link": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a51/live/7667c650-fa31-11f1-b7e9-fba478f7680d.jpg"
-    },
-    {
-      "title": "Avengers director tells fans to 'form your own opinions' following poor reviews",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Joe Russo tells fans the hotly anticipated Avengers: Doomsday was not intended to be a \"safe movie\".",
-      "link": "https://www.bbc.co.uk/news/articles/cwj3kkrr60l1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20d3/live/f4caca90-fa29-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "title": "TikTok fined \u20ac1.9bn and told to stop 'addictive features'",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-      "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "title": "Alleged targeting of Algerians by British Transport Police investigated",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Sergeants allegedly told officers to target Algerians for stop and search, the police watchdog says.",
-      "link": "https://www.bbc.co.uk/news/articles/cwr7gg02x2m7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3bb/live/cc12fb50-957e-11f1-b2ab-0dd01740f9f6.png"
-    },
-    {
-      "title": "Killer who kept woman's body in freezer jailed for at least 35 years",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "George Gordon killed Delia McInerney days before she was due to move to Portugal to start a new life.",
-      "link": "https://www.bbc.co.uk/news/articles/c3vg2x87ly7po?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/588a/live/1fd48d60-f87d-11f1-8195-9b194497d3ab.jpg"
+      "desc": "Prime Minister Andy Burnham has unveiled his 10-year plan, including a scheme to invest \u00a360bn in social and affordable housing over the next decade.",
+      "link": "https://www.bbc.co.uk/news/videos/c6z0kkn8e8kmo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bcb/live/bfe4c920-fa47-11f1-9e1b-4d8e13ed65dd.jpg"
     }
   ],
   "trending": [
@@ -114,13 +114,6 @@
       "image": "https://image.tmdb.org/t/p/w500/glt0v4I89rMWstDNCaFXc5SNyO1.jpg"
     },
     {
-      "title": "Bad Day",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-      "image": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg"
-    },
-    {
       "title": "Spider-Man: Brand New Day",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
@@ -128,11 +121,11 @@
       "image": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
     },
     {
-      "title": "I Play Rocky",
+      "title": "Bad Day",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unles",
-      "image": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg"
+      "desc": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+      "image": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg"
     },
     {
       "title": "Proxies",
@@ -142,11 +135,25 @@
       "image": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg"
     },
     {
-      "title": "Ramayana: Rise of a Legend",
+      "title": "I Play Rocky",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and",
-      "image": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg"
+      "desc": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unles",
+      "image": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg"
+    },
+    {
+      "title": "Paper Tiger",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian",
+      "image": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg"
+    },
+    {
+      "title": "Wildwood",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desp",
+      "image": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg"
     },
     {
       "title": "Clayface",
@@ -156,18 +163,11 @@
       "image": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg"
     },
     {
-      "title": "Avengers: Doomsday World Premiere",
+      "title": "The Odyssey",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans, ",
-      "image": "https://image.tmdb.org/t/p/w500/fayItKZbAVYe5hU0K3nza6RcKHO.jpg"
-    },
-    {
-      "title": "Wildwood",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desp",
-      "image": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg"
+      "desc": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront th",
+      "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
     }
   ],
   "photos": [
