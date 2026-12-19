@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-19T00:03:22.689244Z",
+  "updated": "2026-12-19T05:34:03.977079Z",
   "news": [
+    {
+      "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
+      "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc37/live/8051ea10-fb30-11f1-94af-371b9db96123.jpg"
+    },
     {
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
       "sub": "News",
@@ -10,12 +18,28 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg"
     },
     {
-      "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
+      "title": "Emotional testimony and an apology: Inside Luigi Mangione\u2019s sentencing",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
-      "link": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe41/live/76f24ed0-fafc-11f1-ab45-c5c33df3b5a5.jpg"
+      "desc": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+      "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69fb/live/b1d01980-fb40-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.",
+      "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/018d/live/a172abe0-fb48-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
+      "link": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8c8/live/f72c0590-4f63-11f1-b55d-0f258dce1735.png"
     },
     {
       "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
@@ -26,14 +50,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f0d/live/09dbbd00-fb05-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
-      "title": "Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.",
-      "link": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90b5/live/5fbc0b80-fb0a-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
       "title": "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
       "sub": "News",
       "kicker": "Top news",
@@ -42,36 +58,20 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6f2/live/6ed482c0-fb12-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Government publishes data on foreign national convictions after legal challenge",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The department warned the data has \"considerable limitations\" and should not be used to compare offending rates between nationalities.",
-      "link": "https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b5f/live/dcae8210-fafd-11f1-ab45-c5c33df3b5a5.jpg"
-    },
-    {
-      "title": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.",
-      "link": "https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/137a/live/2892bb80-fb01-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg"
-    },
-    {
       "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
       "sub": "News",
       "kicker": "Top news",
       "desc": "Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.",
       "link": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8fcc/live/32b3aaf0-fb35-11f1-876a-434c2f79affa.jpg"
+    },
+    {
+      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+      "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5dc/live/8234cd50-fb50-11f1-a65a-110f865d5ef2.jpg"
     },
     {
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
@@ -85,17 +85,17 @@
       "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The newly unsealed court testimony also details the suspect's alleged motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "desc": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
       "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg"
     },
     {
-      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+      "title": "The best albums and songs of 2026",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
-      "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d55d/live/8c562e00-faec-11f1-b462-6bbda1ac84cb.jpg"
+      "desc": "We compiled more than 40 end-of-year lists to create a definitive ranking, including artists from Olivia Rodrigo to Madonna.",
+      "link": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/989c/live/830ca1a0-fb4e-11f1-b462-6bbda1ac84cb.jpg"
     }
   ],
   "trending": [
@@ -111,7 +111,7 @@
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies r",
-      "image": "https://image.tmdb.org/t/p/w500/glt0v4I89rMWstDNCaFXc5SNyO1.jpg"
+      "image": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg"
     },
     {
       "title": "Ray Gunn",
@@ -128,20 +128,6 @@
       "image": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
     },
     {
-      "title": "I Play Rocky",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unles",
-      "image": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg"
-    },
-    {
-      "title": "Avengers: Doomsday World Premiere",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans, ",
-      "image": "https://image.tmdb.org/t/p/w500/fayItKZbAVYe5hU0K3nza6RcKHO.jpg"
-    },
-    {
       "title": "Proxies",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
@@ -156,11 +142,25 @@
       "image": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg"
     },
     {
-      "title": "The Odyssey",
+      "title": "Avengers: Doomsday World Premiere",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront th",
-      "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
+      "desc": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans, ",
+      "image": "https://image.tmdb.org/t/p/w500/fayItKZbAVYe5hU0K3nza6RcKHO.jpg"
+    },
+    {
+      "title": "I Play Rocky",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unles",
+      "image": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg"
+    },
+    {
+      "title": "Clayface",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigur",
+      "image": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg"
     },
     {
       "title": "Paper Tiger",
