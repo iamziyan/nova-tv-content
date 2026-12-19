@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-18T20:42:18.413746Z",
+  "updated": "2026-12-19T00:03:22.689244Z",
   "news": [
+    {
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg"
+    },
     {
       "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
       "sub": "News",
@@ -58,12 +66,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg"
     },
     {
-      "title": "Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto",
+      "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like",
-      "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"
+      "desc": "Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8fcc/live/32b3aaf0-fb35-11f1-876a-434c2f79affa.jpg"
     },
     {
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
@@ -74,12 +82,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
     },
     {
-      "title": "Justin Timberlake tells documentary he was abused as a toddler",
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-      "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5177/live/39b86280-faf6-11f1-b462-6bbda1ac84cb.jpg"
+      "desc": "The newly unsealed court testimony also details the suspect's alleged motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg"
     },
     {
       "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
@@ -88,14 +96,6 @@
       "desc": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
       "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d55d/live/8c562e00-faec-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "title": "This year's whimsical Christmas trend is easy to create at home - here's how",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's how you can create it.",
-      "link": "https://www.bbc.co.uk/news/articles/cjdx1py4dx2go?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae01/live/4c8350e0-faf2-11f1-b462-6bbda1ac84cb.jpg"
     }
   ],
   "trending": [
@@ -114,20 +114,6 @@
       "image": "https://image.tmdb.org/t/p/w500/glt0v4I89rMWstDNCaFXc5SNyO1.jpg"
     },
     {
-      "title": "Spider-Man: Brand New Day",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a change in Pe",
-      "image": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
-    },
-    {
-      "title": "Bad Day",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-      "image": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg"
-    },
-    {
       "title": "Ray Gunn",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
@@ -135,11 +121,11 @@
       "image": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg"
     },
     {
-      "title": "Proxies",
+      "title": "Spider-Man: Brand New Day",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-      "image": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg"
+      "desc": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a change in Pe",
+      "image": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
     },
     {
       "title": "I Play Rocky",
@@ -149,13 +135,6 @@
       "image": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg"
     },
     {
-      "title": "Paper Tiger",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian",
-      "image": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg"
-    },
-    {
       "title": "Avengers: Doomsday World Premiere",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
@@ -163,11 +142,32 @@
       "image": "https://image.tmdb.org/t/p/w500/fayItKZbAVYe5hU0K3nza6RcKHO.jpg"
     },
     {
+      "title": "Proxies",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "image": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg"
+    },
+    {
+      "title": "Bad Day",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+      "image": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg"
+    },
+    {
       "title": "The Odyssey",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront th",
       "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
+    },
+    {
+      "title": "Paper Tiger",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian",
+      "image": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg"
     }
   ],
   "photos": [
