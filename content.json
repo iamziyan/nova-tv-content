@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-19T15:59:09.710032Z",
+  "updated": "2026-12-19T19:39:29.126358Z",
   "news": [
     {
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+      "desc": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
       "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a30/live/55e22230-fbbd-11f1-b462-6bbda1ac84cb.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg"
     },
     {
       "title": "Cambridge chancellor denies misconduct towards students after university investigation",
@@ -18,14 +18,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6df/live/1cc02a90-fb74-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
-      "title": "Glasgow carnival ride accident 'was like watching a car crash'",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow.",
-      "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c341/live/42040430-fbc3-11f1-83aa-1be806eb3ef7.png"
-    },
-    {
       "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
       "sub": "News",
       "kicker": "Top news",
@@ -34,20 +26,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/018d/live/a172abe0-fb48-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+      "title": "Glasgow carnival ride accident 'was like watching a car crash'",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg"
-    },
-    {
-      "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.",
-      "link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc17/live/9543e470-fbab-11f1-9e45-9b61e08bd868.jpg"
+      "desc": "Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.",
+      "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c341/live/42040430-fbc3-11f1-83aa-1be806eb3ef7.png"
     },
     {
       "title": "Your ultimate guide to 2026's best albums and songs - plus the stories behind them",
@@ -90,12 +74,28 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc8/live/5e593c70-fae4-11f1-9a3b-5d1eca5dc5f4.jpg"
     },
     {
-      "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
+      "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
-      "link": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8c8/live/f72c0590-4f63-11f1-b55d-0f258dce1735.png"
+      "desc": "The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.",
+      "link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc17/live/9543e470-fbab-11f1-9e45-9b61e08bd868.jpg"
+    },
+    {
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg"
+    },
+    {
+      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg"
     }
   ],
   "trending": [
