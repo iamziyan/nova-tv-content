@@ -1,13 +1,21 @@
 {
-  "updated": "2026-12-19T22:43:49.790092Z",
+  "updated": "2026-12-20T01:38:47.440625Z",
   "news": [
     {
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "title": "Briefings against King over Lords plan must stop, says No 10",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg"
+      "desc": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
+      "link": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9cc8/live/56e765f0-fbf9-11f1-bd0a-d3140ebbd999.jpg"
+    },
+    {
+      "title": "Police officers injured as Israel anti-government protests turn violent",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78c9/live/fbda0080-fbfa-11f1-a6a6-97f6d8dcd804.jpg"
     },
     {
       "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
@@ -26,20 +34,20 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82f3/live/4df56ab0-fbf3-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg"
+    },
+    {
       "title": "King's Christmas message to come from Highgrove for first time",
       "sub": "News",
       "kicker": "Top news",
       "desc": "The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.",
       "link": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bce3/live/afa1fc30-fbbf-11f1-9370-d5018922a27d.jpg"
-    },
-    {
-      "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
-      "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/018d/live/a172abe0-fb48-11f1-857b-116d6e26972c.jpg"
     },
     {
       "title": "Glasgow carnival ride accident 'was like watching a car crash'",
@@ -50,52 +58,44 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c341/live/42040430-fbc3-11f1-83aa-1be806eb3ef7.png"
     },
     {
-      "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
+      "title": "Discovering birdsong's secret language during my painful year",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.",
-      "link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc17/live/9543e470-fbab-11f1-9e45-9b61e08bd868.jpg"
+      "desc": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+      "link": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7d4/live/8eabfb90-fa41-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Your ultimate guide to 2026's best albums and songs - plus the stories behind them",
+      "title": "Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.",
-      "link": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/989c/live/830ca1a0-fb4e-11f1-b462-6bbda1ac84cb.jpg"
+      "desc": "The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.",
+      "link": "https://www.bbc.co.uk/news/articles/cq702dgxz9wdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01a4/live/08460d70-fa37-11f1-9ac5-d55a3ed42023.jpg"
     },
     {
-      "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.",
-      "link": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8894/live/51f31ec0-fa3e-11f1-857b-116d6e26972c.png"
+      "desc": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg"
     },
     {
-      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
-      "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45c6/live/b0dffca0-f95d-11f1-a11e-7d1d67700488.jpg"
+      "desc": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg"
     },
     {
-      "title": "You love your partner, but whose family gets you for Christmas?",
+      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "From alternating between families to going separate ways - couples tell us how they're spending it.",
-      "link": "https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12e4/live/b3be3f60-fbb8-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg"
+      "desc": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+      "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a72/live/442608a0-faf9-11f1-857b-116d6e26972c.png"
     }
   ],
   "trending": [
@@ -121,6 +121,13 @@
       "image": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg"
     },
     {
+      "title": "Proxies",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "image": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg"
+    },
+    {
       "title": "Spider-Man: Brand New Day",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
@@ -135,13 +142,6 @@
       "image": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg"
     },
     {
-      "title": "Proxies",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-      "image": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg"
-    },
-    {
       "title": "Bad Day",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
@@ -149,18 +149,18 @@
       "image": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg"
     },
     {
-      "title": "The Odyssey",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront th",
-      "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
-    },
-    {
       "title": "Paper Tiger",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian",
       "image": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg"
+    },
+    {
+      "title": "Avengers: Doomsday World Premiere",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans, ",
+      "image": "https://image.tmdb.org/t/p/w500/fayItKZbAVYe5hU0K3nza6RcKHO.jpg"
     },
     {
       "title": "Clayface",
