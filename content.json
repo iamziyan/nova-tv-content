@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T18:41:26.047562Z",
+  "updated": "2026-12-20T22:04:23.360367Z",
   "news": [
     {
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
@@ -50,10 +50,18 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da13/live/bab6b680-fc6c-11f1-833b-81c7d06cc3f7.jpg"
     },
     {
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+      "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg"
+    },
+    {
       "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and ",
+      "desc": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
       "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd56/live/e6c39c10-fc6d-11f1-83aa-1be806eb3ef7.jpg"
     },
@@ -66,28 +74,20 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+      "title": "Safety warning issued two years before Glasgow carnival ride accident",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg"
+      "desc": "A child was injured and two women were badly hurt, one of them critically, when the Jumpin' Frog ride malfunctioned on Friday.",
+      "link": "https://www.bbc.co.uk/news/articles/c83vvxr5k903o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82ce/live/e5276780-fc89-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Root leads England to statement win in South Africa",
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3b/live/142cade0-fc7d-11f1-a601-dfcf3c550564.jpg"
-    },
-    {
-      "title": "Iran bans sale of GTA 6 over violence and nudity",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-      "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg"
+      "desc": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor review",
+      "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9bf/live/a3c98520-fcb1-11f1-be28-a1b0fc90eb15.jpg"
     },
     {
       "title": "This family share a home with young offenders - and say it's tougher than regular prison",
@@ -128,13 +128,6 @@
       "image": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
     },
     {
-      "title": "The Cat in the Hat",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this a",
-      "image": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg"
-    },
-    {
       "title": "I Play Rocky",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
@@ -149,6 +142,13 @@
       "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
     },
     {
+      "title": "Bad Day",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+      "image": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg"
+    },
+    {
       "title": "Proxies",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
@@ -156,11 +156,11 @@
       "image": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg"
     },
     {
-      "title": "Bad Day",
+      "title": "Paper Tiger",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-      "image": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg"
+      "desc": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian",
+      "image": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg"
     },
     {
       "title": "Clayface",
