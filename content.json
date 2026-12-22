@@ -1,101 +1,101 @@
 {
-  "updated": "2026-12-22T05:16:37.479834Z",
+  "updated": "2026-12-22T12:53:25.681462Z",
   "news": [
+    {
+      "title": "Sixth man jailed for sexual abuse of Joanne Young",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.",
+      "link": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e045/live/499ea0e0-fdfa-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "Burnham says men and boys need to call out abuse after Joanne Young case",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Rape Crisis warns that cases where women are drugged and abused are \"significantly more common than we previously thought\".",
+      "link": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e74d/live/d254d580-fde1-11f1-b2ba-512104b4ad08.png"
+    },
+    {
+      "title": "Bodycam shows parents pleading with boy, 14, to talk about murdering teenager",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The boy will be sentenced next year after being found guilty of Lilly Jones' murder.",
+      "link": "https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a320/live/0c017b70-fd2f-11f1-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain \u201cwhy they chose to hide it from the public\u201d.",
+      "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "PM says smartphones for young children like giving them cigarettes",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Andy Burnham says new guidance will help parents who are facing pressure to buy their young children phones.",
+      "link": "https://www.bbc.co.uk/news/articles/crkgg98k2j7eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e7d/live/614a2eb0-fe01-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "Watch: Winter solstice sunrise celebrations at Stonehenge",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "There was drumming and chanting at Stonehenge after the UK had its shortest day of the year.",
+      "link": "https://www.bbc.co.uk/news/videos/cwvgglpy4klko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cafa/live/96570520-fdfb-11f1-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "title": "Inside the benefits hotspot where young people are fighting to escape joblessness",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "As the government considers benefit reforms, we meet young people trying to overcome barriers to work.",
+      "link": "https://www.bbc.co.uk/news/articles/c6n83ddjxj3po?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2cd/live/03848cb0-fb06-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg"
+    },
+    {
+      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
+      "link": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg"
+    },
+    {
+      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg"
+    },
+    {
+      "title": "Iranians tell of escalating torture and executions",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+      "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/0c593000-fd3d-11f1-bbf3-2f61110603a9.jpg"
+    },
     {
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
+      "desc": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
       "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
-    },
-    {
-      "title": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.",
-      "link": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b934/live/3a0e1f70-fd6e-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "title": "'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.",
-      "link": "https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5aa5/live/bda81b20-fd5e-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.",
-      "link": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/039d/live/54482bb0-fd46-11f1-846a-eb263a05727a.jpg"
-    },
-    {
-      "title": "Mahmood's immigration rules threaten future of science in UK, academics warn",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.",
-      "link": "https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16e6/live/89ec86c0-fdba-11f1-a178-a59b0bd09e0f.jpg"
-    },
-    {
-      "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the B",
-      "link": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a884/live/6ee46040-fd8e-11f1-a7a5-0965963a8806.jpg"
-    },
-    {
-      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-      "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg"
-    },
-    {
-      "title": "SpaceX successfully catches booster after Starship rocket launch",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
-      "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e11e/live/72fe1520-fdb8-11f1-8746-d5eb850fe69a.jpg"
-    },
-    {
-      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "title": "Man City appeal hearing concludes with outcome expected in January",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expec",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/217b/live/79565be0-fd80-11f1-b2e6-7709823a694a.jpg"
-    },
-    {
-      "title": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.",
-      "link": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f276/live/3043f730-fd69-11f1-83aa-1be806eb3ef7.jpg"
     }
   ],
   "trending": [
@@ -128,18 +128,11 @@
       "image": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
     },
     {
-      "title": "The Cat in the Hat",
+      "title": "Paper Tiger",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this a",
-      "image": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg"
-    },
-    {
-      "title": "The Odyssey",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront th",
-      "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
+      "desc": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian",
+      "image": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg"
     },
     {
       "title": "I Play Rocky",
@@ -149,25 +142,32 @@
       "image": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg"
     },
     {
-      "title": "Proxies",
+      "title": "Jumanji: Open World",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-      "image": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg"
+      "desc": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home\u2014as Jumanji breaks free of its console, unleashing its ch",
+      "image": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg"
     },
     {
-      "title": "Paper Tiger",
+      "title": "The Odyssey",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian",
-      "image": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg"
+      "desc": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront th",
+      "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
     },
     {
-      "title": "Wildwood",
+      "title": "The Cat in the Hat",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desp",
-      "image": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg"
+      "desc": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this a",
+      "image": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg"
+    },
+    {
+      "title": "Clayface",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigur",
+      "image": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg"
     }
   ],
   "photos": [
