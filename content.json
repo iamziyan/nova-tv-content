@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-23T20:03:34.348511Z",
+  "updated": "2026-12-24T00:37:20.483775Z",
   "news": [
     {
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg"
+      "desc": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+      "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg"
     },
     {
-      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "title": "Drone restrictions introduced at over 150 UK defence sites",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
-      "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18e9/live/5bbd11d0-fed6-11f1-857b-116d6e26972c.jpg"
+      "desc": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
+      "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/266f/live/cae860f0-ff1c-11f1-83c0-314a3fe5de18.jpg"
     },
     {
       "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
@@ -26,20 +26,44 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
-      "title": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
+      "title": "Who died in 2026? Notable deaths of the year",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.",
-      "link": "https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b15/live/16323850-fee2-11f1-83aa-1be806eb3ef7.jpg"
+      "desc": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
+      "link": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00a4/live/313e4f70-f326-11f1-a094-5fdc692f3e33.png"
     },
     {
-      "title": "Medals stolen from ex armed forces minister",
+      "title": "US-China trade truce extended by six months, Bessent says",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d7ff/live/5f1364f0-ff27-11f1-90da-e3ecd3b19d81.jpg"
+    },
+    {
+      "title": "Lord offers \u00a350k for ex-minister's stolen medals",
       "sub": "News",
       "kicker": "Top news",
       "desc": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
       "link": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05e8/live/06c4d430-fee3-11f1-9964-5fae67907ab3.png"
+    },
+    {
+      "title": "Inside King's choice to deliver 'personal' Christmas message from Highgrove",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.",
+      "link": "https://www.bbc.co.uk/news/articles/c3x22ller1dno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ef/live/92d17210-ff12-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+      "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b35/live/49e77fc0-feb5-11f1-9254-ef00a0bb8b1e.jpg"
     },
     {
       "title": "Man jailed after abuse victim signalled stranger",
@@ -50,20 +74,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e6ac/live/40b5b760-fee6-11f1-9f6b-0f12987c0a22.jpg"
     },
     {
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-      "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg"
-    },
-    {
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy",
-      "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2d5/live/450d3510-fdfe-11f1-b462-6bbda1ac84cb.jpg"
+      "desc": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f175/live/d9634b90-ff17-11f1-aebd-79a7a320d3e1.jpg"
     },
     {
       "title": "Farage to receive state-funded armed security after increase in threats",
@@ -80,22 +96,6 @@
       "desc": "The broadcaster says journalists working for its Persian service and their families face escalating threats.",
       "link": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d30/live/61ac5590-fef6-11f1-b2da-2b3f653cd9b4.jpg"
-    },
-    {
-      "title": "Mother of Henry Nowak's killer refused major deportation appeal",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.",
-      "link": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f63d/live/8fe0dc80-5aa8-11f1-b277-cd187c78657d.jpg"
-    },
-    {
-      "title": "The Man With No Name who became a giant of American cinema",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
-      "link": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea80/live/0cf7f900-fea6-11f1-857b-116d6e26972c.jpg"
     }
   ],
   "trending": [
@@ -114,18 +114,18 @@
       "image": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg"
     },
     {
-      "title": "Ray Gunn",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia s",
-      "image": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg"
-    },
-    {
       "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Ho",
       "image": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg"
+    },
+    {
+      "title": "Ray Gunn",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia s",
+      "image": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg"
     },
     {
       "title": "Spider-Man: Brand New Day",
@@ -156,18 +156,18 @@
       "image": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg"
     },
     {
-      "title": "Clayface",
+      "title": "Club Kid",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigur",
-      "image": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg"
+      "desc": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "image": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg"
     },
     {
-      "title": "Proxies",
+      "title": "Wildwood",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-      "image": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg"
+      "desc": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desp",
+      "image": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg"
     }
   ],
   "photos": [
