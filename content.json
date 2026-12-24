@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-24T14:43:37.374065Z",
+  "updated": "2026-12-24T20:26:23.585159Z",
   "news": [
     {
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+      "desc": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
       "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg"
     },
@@ -16,14 +16,6 @@
       "desc": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
       "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b14/live/d95f6bd0-ff97-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "Drone restrictions introduced at over 150 UK defence sites",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
-      "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/266f/live/cae860f0-ff1c-11f1-83c0-314a3fe5de18.jpg"
     },
     {
       "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
@@ -42,44 +34,36 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00a4/live/313e4f70-f326-11f1-a094-5fdc692f3e33.png"
     },
     {
-      "title": "Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.",
-      "link": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/55af/live/785b7a30-ff7a-11f1-8061-f1fe7bbd3e63.png"
+      "desc": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Australian mainland set for first white Christmas in 20 years",
+      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-      "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aebd/live/38fb0cf0-ff8b-11f1-83aa-1be806eb3ef7.png"
+      "desc": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
+      "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/141a/live/de226390-ffc2-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
-      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "title": "Warning for Christmas Day swims as large waves and high tides forecast",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg"
+      "desc": "The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. \nMany people take to ",
+      "link": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/490d/live/18ff9f20-fdf0-11f1-aeca-836e7cd560a6.jpg"
     },
     {
-      "title": "UK could see one of its warmest Christmas Days on record",
+      "title": "Drone restrictions introduced at over 150 UK defence sites",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.",
-      "link": "https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5cc/live/884b8690-ff9f-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "Why the King's Christmas message is coming from Highgrove this year",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.",
-      "link": "https://www.bbc.co.uk/news/articles/c3x22ller1dno?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ef/live/92d17210-ff12-11f1-857b-116d6e26972c.jpg"
+      "desc": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
+      "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/266f/live/cae860f0-ff1c-11f1-83c0-314a3fe5de18.jpg"
     },
     {
       "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
@@ -90,12 +74,28 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
-      "title": "Medal thieves are scum of the earth, MP Carns says",
+      "title": "Sharon Osbourne donation feeds hundreds at Christmas meal",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Ex-armed forces minister Al Carns hopes a \u00a350,000 reward will make the thieves \"rat each other out\".",
-      "link": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/737e/live/427c0090-ff77-11f1-b462-6bbda1ac84cb.jpg"
+      "desc": "More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.",
+      "link": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e6e7/live/93ef6920-ffaa-11f1-942a-a1fbc94268d0.jpg"
+    },
+    {
+      "title": "Nasa shares image of 'Christmas Tree' star cluster",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+      "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg"
+    },
+    {
+      "title": "The snow art Christmas scenes that have taken over part of Glasgow",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Lisa Good has created snow art for the windows of more than two dozen shops and homes.",
+      "link": "https://www.bbc.co.uk/news/articles/c3177gj5471ro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5923/live/b43a98e0-feb9-11f1-b629-6b90790b66f4.jpg"
     }
   ],
   "trending": [
@@ -135,18 +135,18 @@
       "image": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
     },
     {
-      "title": "The Cat in the Hat",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this a",
-      "image": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg"
-    },
-    {
       "title": "The Odyssey",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront th",
       "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
+    },
+    {
+      "title": "The Cat in the Hat",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this a",
+      "image": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg"
     },
     {
       "title": "I Play Rocky",
@@ -163,11 +163,11 @@
       "image": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg"
     },
     {
-      "title": "King",
+      "title": "Wildwood",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-      "image": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg"
+      "desc": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desp",
+      "image": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg"
     }
   ],
   "photos": [
