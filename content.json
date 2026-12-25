@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T20:26:23.585159Z",
+  "updated": "2026-12-25T00:32:25.578741Z",
   "news": [
     {
       "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
@@ -10,36 +10,68 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
-      "title": "Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
-      "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b14/live/d95f6bd0-ff97-11f1-857b-116d6e26972c.jpg"
+      "desc": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+      "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
-      "link": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8a4/live/e4b13260-ff84-11f1-9fa0-6d7365de9e4a.jpg"
+      "desc": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e59/live/7802c5b0-ffe4-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Who died in 2026? Notable deaths of the year",
+      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
-      "link": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00a4/live/313e4f70-f326-11f1-a094-5fdc692f3e33.png"
+      "desc": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+      "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "title": "Spacewalk disrupted by 'finicky' connector on International Space Station",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-      "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg"
+      "desc": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "Storms bring flight chaos and flood warnings to US",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg"
+    },
+    {
+      "title": "What it's like to work the Christmas shift - by those on the NHS front line",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44d9/live/e3e56c70-fa2a-11f1-89f2-4ff09550d950.jpg"
+    },
+    {
+      "title": "Exceptionally mild Christmas puts century-old record at risk",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.",
+      "link": "https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5cc/live/884b8690-ff9f-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "Emotional tributes to Glen Hansard at Dublin Christmas Eve busk",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.",
+      "link": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26e2/live/d2f304d0-ffa3-11f1-ac92-95e673322aa2.jpg"
     },
     {
       "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
@@ -50,52 +82,20 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/141a/live/de226390-ffc2-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
-      "title": "Warning for Christmas Day swims as large waves and high tides forecast",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. \nMany people take to ",
-      "link": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/490d/live/18ff9f20-fdf0-11f1-aeca-836e7cd560a6.jpg"
+      "desc": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Drone restrictions introduced at over 150 UK defence sites",
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
-      "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/266f/live/cae860f0-ff1c-11f1-83c0-314a3fe5de18.jpg"
-    },
-    {
-      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "title": "Sharon Osbourne donation feeds hundreds at Christmas meal",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.",
-      "link": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e6e7/live/93ef6920-ffaa-11f1-942a-a1fbc94268d0.jpg"
-    },
-    {
-      "title": "Nasa shares image of 'Christmas Tree' star cluster",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-      "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg"
-    },
-    {
-      "title": "The snow art Christmas scenes that have taken over part of Glasgow",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Lisa Good has created snow art for the windows of more than two dozen shops and homes.",
-      "link": "https://www.bbc.co.uk/news/articles/c3177gj5471ro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5923/live/b43a98e0-feb9-11f1-b629-6b90790b66f4.jpg"
+      "desc": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/506d/live/bad93d80-ffec-11f1-b462-6bbda1ac84cb.jpg"
     }
   ],
   "trending": [
@@ -121,13 +121,6 @@
       "image": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg"
     },
     {
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Ho",
-      "image": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg"
-    },
-    {
       "title": "Spider-Man: Brand New Day",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
@@ -142,6 +135,13 @@
       "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
     },
     {
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Ho",
+      "image": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg"
+    },
+    {
       "title": "The Cat in the Hat",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
@@ -149,11 +149,11 @@
       "image": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg"
     },
     {
-      "title": "I Play Rocky",
+      "title": "King",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unles",
-      "image": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg"
+      "desc": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+      "image": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg"
     },
     {
       "title": "Club Kid",
@@ -163,11 +163,11 @@
       "image": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg"
     },
     {
-      "title": "Wildwood",
+      "title": "I Play Rocky",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desp",
-      "image": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg"
+      "desc": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unles",
+      "image": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg"
     }
   ],
   "photos": [
