@@ -1,61 +1,53 @@
 {
-  "updated": "2026-12-25T07:19:54.045239Z",
+  "updated": "2026-12-25T14:58:50.353120Z",
   "news": [
     {
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "title": "Camilla misses traditional service at Sandringham due to flu",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "'We're on constant combat alert': Unease near front line as ceasefire begins",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "Royal Family to attend traditional service at Sandringham",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The royals will greet crowds as they gather to attend the annual service at the Norfolk estate.",
+      "desc": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
       "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e766/live/7429c120-ffab-11f1-942a-a1fbc94268d0.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a9b/live/08c6f660-004f-11f2-a018-bd4753dcd909.jpg"
     },
     {
-      "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+      "title": "Watch: Royals attend Christmas Day church service without Queen Camilla",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
-      "link": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e59/live/7802c5b0-ffe4-11f1-857b-116d6e26972c.jpg"
+      "desc": "Members of the Royal Family have attended their traditional Christmas Day church service at Sandringham.",
+      "link": "https://www.bbc.co.uk/news/videos/c6wyyded9k8vo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2318/live/1409ac80-0062-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
-      "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg"
+      "desc": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png"
     },
     {
-      "title": "Storms bring flight chaos and flood warnings to US",
+      "title": "China warns of global economic chaos over US chip law",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg"
+      "desc": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "title": "What it's like to work the Christmas shift - by those on the NHS front line",
+      "title": "UK records its mildest Christmas Day morning on record",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
-      "link": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a49/live/f7c090a0-002c-11f2-857b-116d6e26972c.jpg"
+      "desc": "After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains",
+      "link": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4fc/live/67d090e0-0067-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "title": "Harry Potter fans and critics give their verdicts on new TV show",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+      "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e978/live/150ff190-0065-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
       "title": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
@@ -66,6 +58,14 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5bfe/live/88fc3710-f94b-11f1-a177-cdd300155b36.jpg"
     },
     {
+      "title": "Couple who let a stranger in at Christmas hope their story has inspired others",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Rob and Dianne Parsons invited a man into their home and he lived with them for 45 years.",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgvg97471xo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae5d/live/bb007490-ffec-11f1-83aa-1be806eb3ef7.png"
+    },
+    {
       "title": "How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas",
       "sub": "News",
       "kicker": "Top news",
@@ -74,20 +74,20 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f82/live/c299fc80-fec5-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "title": "What it's like to work the Christmas shift - by those on the NHS front line",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-      "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png"
+      "desc": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a49/live/f7c090a0-002c-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "title": "A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica",
+      "title": "The 26 best sports photos of 2026 - and the stories behind them",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Milly Dunne, 28, is spending Christmas on the Rothera Research Station in Antarctica.",
-      "link": "https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1887/live/154308b0-f984-11f1-857b-116d6e26972c.jpg"
+      "desc": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
+      "link": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c727/live/ad3e1900-0048-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
       "title": "Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins",
@@ -104,7 +104,7 @@
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "image": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg"
+      "image": "https://image.tmdb.org/t/p/w500/fmcKCDdPXJkE3UbVwbmFuimqQX4.jpg"
     },
     {
       "title": "Dune: Part Three",
@@ -149,11 +149,11 @@
       "image": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg"
     },
     {
-      "title": "I Play Rocky",
+      "title": "King",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unles",
-      "image": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg"
+      "desc": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+      "image": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg"
     },
     {
       "title": "Club Kid",
@@ -163,11 +163,11 @@
       "image": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg"
     },
     {
-      "title": "The Angry Birds Movie 3",
+      "title": "Wildwood",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
-      "image": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg"
+      "desc": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desp",
+      "image": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg"
     }
   ],
   "photos": [
