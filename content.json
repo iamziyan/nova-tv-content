@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T20:27:48.034069Z",
+  "updated": "2026-12-26T00:25:15.169780Z",
   "news": [
     {
       "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
@@ -18,36 +18,20 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d20/live/903105e0-008c-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg"
+    },
+    {
       "title": "Strictly Come Dancing crowns its Christmas champions",
       "sub": "News",
       "kicker": "Top news",
       "desc": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
       "link": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aaed/live/c925a140-fb09-11f1-a65e-c357c97eeb8b.jpg"
-    },
-    {
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
-      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c285/live/f7c7f3f0-008a-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death.",
-      "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc0b/live/6bd393c0-fec0-11f1-b629-6b90790b66f4.jpg"
-    },
-    {
-      "title": "China warns of global economic chaos over US chip law",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"
     },
     {
       "title": "Harry Potter fans and critics give their verdicts on new TV show",
@@ -58,12 +42,52 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e978/live/150ff190-0065-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-      "title": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
+      "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "How much attention did you pay to what happened in the world between January and March 2026?",
-      "link": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5bfe/live/88fc3710-f94b-11f1-a177-cdd300155b36.jpg"
+      "desc": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death.",
+      "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc0b/live/6bd393c0-fec0-11f1-b629-6b90790b66f4.jpg"
+    },
+    {
+      "title": "UK player wins EuroMillions \u00a344.8m Christmas Day jackpot",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.",
+      "link": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ef4/live/89e1fd00-00bb-11f2-b755-e53e6ec8069f.jpg"
+    },
+    {
+      "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
+      "link": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5aff/live/4965d350-fd5a-11f1-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "title": "Squeezable, stretchable\u2026 and hard to get hold of - the year of the squishy",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.",
+      "link": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e20/live/b39b2f20-feba-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "The ice swimmer who lost her tolerance to cold... and then found it again",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.",
+      "link": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4181/live/907aa4d0-d3a4-11f1-a5cd-49637fcbd4e4.jpg"
+    },
+    {
+      "title": "Watch: Rare pygmy hippo born at Virginia zoo days before Christmas",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.",
+      "link": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88ef/live/c4bbcb50-0097-11f2-857b-116d6e26972c.jpg"
     },
     {
       "title": "The 26 best sports photos of 2026 - and the stories behind them",
@@ -72,30 +96,6 @@
       "desc": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
       "link": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea40/live/aa0300b0-0094-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "title": "Couple who let a stranger in at Christmas hope their story has inspired others",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Rob and Dianne Parsons invited a man into their home and he lived with them for 45 years.",
-      "link": "https://www.bbc.co.uk/news/articles/cmkgvg97471xo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae5d/live/bb007490-ffec-11f1-83aa-1be806eb3ef7.png"
-    },
-    {
-      "title": "Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Russia editor Steve Rosenberg is joined by cellist and Channel 4 News presenter Ciaran Jenkins",
-      "link": "https://www.bbc.co.uk/news/videos/cq077n740p29o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10ef/live/440ed3d0-feee-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
-      "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg"
     }
   ],
   "trending": [
@@ -114,11 +114,11 @@
       "image": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg"
     },
     {
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "title": "The Odyssey",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Ho",
-      "image": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg"
+      "desc": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront th",
+      "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
     },
     {
       "title": "Ray Gunn",
@@ -128,18 +128,18 @@
       "image": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg"
     },
     {
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Ho",
+      "image": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg"
+    },
+    {
       "title": "Spider-Man: Brand New Day",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a change in Pe",
       "image": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
-    },
-    {
-      "title": "The Odyssey",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront th",
-      "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
     },
     {
       "title": "The Cat in the Hat",
@@ -149,25 +149,25 @@
       "image": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg"
     },
     {
-      "title": "Club Kid",
+      "title": "Jumanji: Open World",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-      "image": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg"
-    },
-    {
-      "title": "King",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-      "image": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg"
+      "desc": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home\u2014as Jumanji breaks free of its console, unleashing its ch",
+      "image": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg"
     },
     {
       "title": "I Play Rocky",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unles",
-      "image": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg"
+      "image": "https://image.tmdb.org/t/p/w500/dvIH9e3WyiyRwFaZF6D8k3FBJgp.jpg"
+    },
+    {
+      "title": "Proxies",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "image": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg"
     }
   ],
   "photos": [
