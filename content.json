@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T13:34:40.695072Z",
+  "updated": "2026-12-26T18:36:33.170669Z",
   "news": [
     {
       "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
@@ -10,14 +10,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbdd/live/3ea6cdd0-90b7-11f1-b8ee-9b3c26ad07bb.jpg"
     },
     {
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg"
-    },
-    {
       "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
       "sub": "News",
       "kicker": "Top news",
@@ -26,28 +18,36 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg"
     },
     {
-      "title": "Heavy rain and strong winds to disrupt Boxing Day plans",
+      "title": "Harry Potter streamed by 2.7m on day one as UK Christmas viewing falls on TV channels",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains",
-      "link": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76c5/live/a1ede160-0111-11f2-b81a-f362390df9b6.jpg"
+      "desc": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
+      "link": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4688/live/6ee0ed40-0151-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Man arrested on suspicion of Christmas Day murder",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The woman was pronounced dead at the scene and a 59-year-old man is being questioned.",
-      "link": "https://www.bbc.co.uk/news/articles/c35yydj582kvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6a4/live/0fcadf60-0128-11f2-b23c-992667df8a33.jpg"
+      "desc": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg"
     },
     {
-      "title": "Watch: Thousands gather on beaches for Christmas Day swims",
+      "title": "Watch: Are Boxing Day sales as popular as they used to be?",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "More than 750 people are estimated to have taken the plunge in Felixstowe and Lowestoft in Suffolk.",
-      "link": "https://www.bbc.co.uk/news/videos/cmz77qnp82rdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5351/live/315a7c50-0103-11f2-83aa-1be806eb3ef7.jpg"
+      "desc": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
+      "link": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/24bb/live/bb90d090-0153-11f2-83aa-1be806eb3ef7.png"
+    },
+    {
+      "title": "Rare 'wave clouds' captured along  Antrim coast on Christmas Day",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.",
+      "link": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a482/live/9bf43430-012f-11f2-b23c-992667df8a33.jpg"
     },
     {
       "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
@@ -58,12 +58,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/424b/live/b58c5e80-0130-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
-      "title": "Harry Potter fans and critics give their verdicts on new TV show",
+      "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-      "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cebf/live/81b30830-00f8-11f2-83aa-1be806eb3ef7.jpg"
+      "desc": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?",
+      "link": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/89bf/live/4b8ef2b0-ffbc-11f1-a578-fdf7a44aa0ac.jpg"
     },
     {
       "title": "Squeezable and stretchable - the year of the squishy",
@@ -114,25 +114,18 @@
       "image": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg"
     },
     {
+      "title": "Ghost Soldier",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Henry \u201cFitz\u201d Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation ",
+      "image": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg"
+    },
+    {
       "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Ho",
       "image": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg"
-    },
-    {
-      "title": "Ray Gunn",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia s",
-      "image": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg"
-    },
-    {
-      "title": "Spider-Man: Brand New Day",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a change in Pe",
-      "image": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
     },
     {
       "title": "The Odyssey",
@@ -142,32 +135,39 @@
       "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
     },
     {
-      "title": "The Cat in the Hat",
+      "title": "Spider-Man: Brand New Day",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this a",
-      "image": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg"
+      "desc": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a change in Pe",
+      "image": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
+    },
+    {
+      "title": "Ray Gunn",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia s",
+      "image": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg"
     },
     {
       "title": "King",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-      "image": "https://image.tmdb.org/t/p/w500/jEE1mxDSEhTOK3E7U5jKldXAzY5.jpg"
+      "image": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg"
     },
     {
-      "title": "Club Kid",
+      "title": "Mission: Cross 2",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-      "image": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg"
+      "desc": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+      "image": "https://image.tmdb.org/t/p/w500/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg"
     },
     {
-      "title": "Hope",
+      "title": "The Cat in the Hat",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on t",
-      "image": "https://image.tmdb.org/t/p/w500/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg"
+      "desc": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this a",
+      "image": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg"
     }
   ],
   "photos": [
