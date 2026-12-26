@@ -1,61 +1,53 @@
 {
-  "updated": "2026-12-26T06:24:54.233095Z",
+  "updated": "2026-12-26T13:34:40.695072Z",
   "news": [
     {
-      "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+      "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+      "desc": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.",
+      "link": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbdd/live/3ea6cdd0-90b7-11f1-b8ee-9b3c26ad07bb.jpg"
+    },
+    {
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg"
     },
     {
-      "title": "Unlicensed betting sponsors to be banned from Premier League",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a6a/live/612004c0-ff9e-11f1-ac92-95e673322aa2.jpg"
+      "desc": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg"
     },
     {
-      "title": "Harry Potter fans and critics give their verdicts on new TV show",
+      "title": "Heavy rain and strong winds to disrupt Boxing Day plans",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-      "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e978/live/150ff190-0065-11f2-b462-6bbda1ac84cb.jpg"
+      "desc": "After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains",
+      "link": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76c5/live/a1ede160-0111-11f2-b81a-f362390df9b6.jpg"
     },
     {
-      "title": "Bruce Willis' wife calls for US dementia registry",
+      "title": "Man arrested on suspicion of Christmas Day murder",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg"
+      "desc": "The woman was pronounced dead at the scene and a 59-year-old man is being questioned.",
+      "link": "https://www.bbc.co.uk/news/articles/c35yydj582kvo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6a4/live/0fcadf60-0128-11f2-b23c-992667df8a33.jpg"
     },
     {
-      "title": "Japan's defence minister admits communication failures in soldier's death",
+      "title": "Watch: Thousands gather on beaches for Christmas Day swims",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-      "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a966/live/7ce3d540-00ea-11f2-9d8f-cb02ac490ddf.jpg"
-    },
-    {
-      "title": "Rescuers search for survivors after deadly Ecuador landslides",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
-      "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f17/live/7fc05ec0-00de-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "UK player wins EuroMillions \u00a344.8m Christmas Day jackpot",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.",
-      "link": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ef4/live/89e1fd00-00bb-11f2-b755-e53e6ec8069f.jpg"
+      "desc": "More than 750 people are estimated to have taken the plunge in Felixstowe and Lowestoft in Suffolk.",
+      "link": "https://www.bbc.co.uk/news/videos/cmz77qnp82rdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5351/live/315a7c50-0103-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
       "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
@@ -63,10 +55,18 @@
       "kicker": "Top news",
       "desc": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
       "link": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5aff/live/4965d350-fd5a-11f1-b462-6bbda1ac84cb.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/424b/live/b58c5e80-0130-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
-      "title": "Squeezable, stretchable\u2026 and hard to get hold of - the year of the squishy",
+      "title": "Harry Potter fans and critics give their verdicts on new TV show",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+      "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cebf/live/81b30830-00f8-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "title": "Squeezable and stretchable - the year of the squishy",
       "sub": "News",
       "kicker": "Top news",
       "desc": "Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.",
@@ -74,15 +74,15 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e20/live/b39b2f20-feba-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
+      "title": "How to make money from unwanted Christmas presents",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?",
-      "link": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/89bf/live/4b8ef2b0-ffbc-11f1-a578-fdf7a44aa0ac.jpg"
+      "desc": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
-      "title": "The ice swimmer who lost her tolerance to cold... and then found it again",
+      "title": "The ice swimmer who lost her tolerance to cold and then found it again",
       "sub": "News",
       "kicker": "Top news",
       "desc": "Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.",
@@ -90,12 +90,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4181/live/907aa4d0-d3a4-11f1-a5cd-49637fcbd4e4.jpg"
     },
     {
-      "title": "Why TV prices are beating inflation",
+      "title": "From backstabbing to books: Rachel Duffy a year on from Traitors win",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "When most things are getting more expensive, televisions have become better value. Why is that?",
-      "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg"
+      "desc": "The mother-of-three wants to encourage other women and says that if you have ambition and drive, \"you can achieve anything you want\".",
+      "link": "https://www.bbc.co.uk/news/articles/c6qjjrdg0qpwo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6cf8/live/b8fd9c10-fdf1-11f1-aeca-836e7cd560a6.jpg"
     }
   ],
   "trending": [
@@ -135,13 +135,6 @@
       "image": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
     },
     {
-      "title": "Ghost Soldier",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Henry \u201cFitz\u201d Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation ",
-      "image": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg"
-    },
-    {
       "title": "The Odyssey",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
@@ -149,11 +142,18 @@
       "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
     },
     {
-      "title": "Mission: Cross 2",
+      "title": "The Cat in the Hat",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
-      "image": "https://image.tmdb.org/t/p/w500/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg"
+      "desc": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this a",
+      "image": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg"
+    },
+    {
+      "title": "King",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+      "image": "https://image.tmdb.org/t/p/w500/jEE1mxDSEhTOK3E7U5jKldXAzY5.jpg"
     },
     {
       "title": "Club Kid",
@@ -163,11 +163,11 @@
       "image": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg"
     },
     {
-      "title": "King",
+      "title": "Hope",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-      "image": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg"
+      "desc": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on t",
+      "image": "https://image.tmdb.org/t/p/w500/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg"
     }
   ],
   "photos": [
