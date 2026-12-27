@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T22:36:06.464281Z",
+  "updated": "2026-12-27T02:11:55.150712Z",
   "news": [
     {
       "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
@@ -58,20 +58,28 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a482/live/9bf43430-012f-11f2-b23c-992667df8a33.jpg"
     },
     {
-      "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+      "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
-      "link": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/24bb/live/bb90d090-0153-11f2-83aa-1be806eb3ef7.png"
+      "desc": "How much attention did you pay to what happened in the world over the past seven days?",
+      "link": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6309/live/86dcc020-fef6-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
+      "title": "Korean food is having a global moment - but is struggling at home",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
-      "link": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/424b/live/b58c5e80-0130-11f2-83aa-1be806eb3ef7.jpg"
+      "desc": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+      "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+      "link": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81df/live/40accde0-fe0e-11f1-946f-6352b676968a.jpg"
     },
     {
       "title": "Watch: Landslide captured on CCTV in Indonesia",
@@ -80,14 +88,6 @@
       "desc": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
       "link": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/489e/live/5fa1e2c0-016b-11f2-9787-4bd962d8d534.jpg"
-    },
-    {
-      "title": "From backstabbing to books: Rachel Duffy a year on from Traitors win",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The mother-of-three wants to encourage other women and says that if you have ambition and drive, \"you can achieve anything you want\".",
-      "link": "https://www.bbc.co.uk/news/articles/c6qjjrdg0qpwo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6cf8/live/b8fd9c10-fdf1-11f1-aeca-836e7cd560a6.jpg"
     },
     {
       "title": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
@@ -121,13 +121,6 @@
       "image": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg"
     },
     {
-      "title": "Ghost Soldier",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Henry \u201cFitz\u201d Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation ",
-      "image": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg"
-    },
-    {
       "title": "Ray Gunn",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
@@ -149,6 +142,20 @@
       "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
     },
     {
+      "title": "Ghost Soldier",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Henry \u201cFitz\u201d Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation ",
+      "image": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg"
+    },
+    {
+      "title": "The Cat in the Hat",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this a",
+      "image": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg"
+    },
+    {
       "title": "King",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
@@ -161,13 +168,6 @@
       "kicker": "Trending",
       "desc": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "image": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg"
-    },
-    {
-      "title": "The Cat in the Hat",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this a",
-      "image": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg"
     }
   ],
   "photos": [
