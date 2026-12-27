@@ -1,69 +1,53 @@
 {
-  "updated": "2026-12-27T09:09:22.296168Z",
+  "updated": "2026-12-27T16:26:53.994911Z",
   "news": [
     {
-      "title": "England faces more water restrictions this summer unless heavy rain falls",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
-      "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5fac/live/301151e0-01b0-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
       "sub": "News",
       "kicker": "Top news",
       "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"
     },
     {
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1306/live/30a84cd0-01d3-11f2-83aa-1be806eb3ef7.jpg"
+      "desc": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+      "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg"
     },
     {
-      "title": "Police use stun grenades and water cannon to disperse demonstrators in Tel Aviv",
+      "title": "El Ni\u00f1o-linked heatwave in Bolivia kills 13, president says",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
-      "link": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ece/live/4fb2e660-01cb-11f2-857b-116d6e26972c.jpg"
+      "desc": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Man charged with murdering woman on Christmas Day",
+      "title": "Two police motorcyclists seriously injured in M40 crash",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The charge comes after a woman was pronounced dead at a house in Hartlepool, Teesside.",
-      "link": "https://www.bbc.co.uk/news/articles/ckj00r3050rro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6a4/live/0fcadf60-0128-11f2-b23c-992667df8a33.jpg"
+      "desc": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/973e/live/c6070a80-020c-11f2-8da9-0d258fad57f6.png"
     },
     {
-      "title": "Rare The Hobbit book found in charity shop sells for \u00a35,200",
+      "title": "Ruth Jones vows Gavin and Stacey will not return to screens",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
-      "link": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf51/live/5497fb00-01c8-11f2-9e32-c3993facf4d4.jpg"
+      "desc": "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.",
+      "link": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e1a/live/0f47d400-01e9-11f2-b488-ff1f5519e1dd.png"
     },
     {
-      "title": "Beau Greaves: How the 22-year-old darts player has seen her stock rise",
+      "title": "Deluxe albums are keeping us hooked - for better or worse",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1810/live/d9864300-fd4d-11f1-846a-eb263a05727a.jpg"
-    },
-    {
-      "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "How much attention did you pay to what happened in the world over the past seven days?",
-      "link": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6309/live/86dcc020-fef6-11f1-857b-116d6e26972c.jpg"
+      "desc": "Artists are adding to albums to keep us listening, but some critics question the quality of the music.",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/59f9/live/ad4bf430-01d3-11f2-857b-116d6e26972c.jpg"
     },
     {
       "title": "Korean food is having a global moment but is struggling at home",
@@ -74,28 +58,44 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+      "title": "Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
-      "link": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81df/live/40accde0-fe0e-11f1-946f-6352b676968a.jpg"
+      "desc": "How much attention did you pay to what happened in the world between July and September?",
+      "link": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2baf/live/f8953610-01ea-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "title": "Beau Greaves: How the 22-year-old darts player has seen her stock rise",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg"
+      "desc": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1810/live/d9864300-fd4d-11f1-846a-eb263a05727a.jpg"
     },
     {
-      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+      "title": "England faces more water restrictions this summer unless heavy rain falls",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
-      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg"
+      "desc": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5fac/live/301151e0-01b0-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "At least 12 people have died in the region in the past 48 hours, with experts linking El Ni\u00f1o to the heavier precipitation.",
+      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "title": "Man charged with murder of teen stabbed in Eltham",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.",
+      "link": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b854/live/6065cb90-0206-11f2-a9ee-63164e9a10c6.jpg"
     }
   ],
   "trending": [
@@ -121,6 +121,13 @@
       "image": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg"
     },
     {
+      "title": "Ebenezer",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Ye",
+      "image": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg"
+    },
+    {
       "title": "Ghost Soldier",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
@@ -128,18 +135,18 @@
       "image": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg"
     },
     {
-      "title": "Ray Gunn",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia s",
-      "image": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg"
-    },
-    {
       "title": "Spider-Man: Brand New Day",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a change in Pe",
       "image": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
+    },
+    {
+      "title": "Ray Gunn",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia s",
+      "image": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg"
     },
     {
       "title": "The Odyssey",
@@ -156,18 +163,11 @@
       "image": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg"
     },
     {
-      "title": "The Cat in the Hat",
+      "title": "Mission: Cross 2",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this a",
-      "image": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg"
-    },
-    {
-      "title": "Club Kid",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-      "image": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg"
+      "desc": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+      "image": "https://image.tmdb.org/t/p/w500/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg"
     }
   ],
   "photos": [
