@@ -1,21 +1,37 @@
 {
-  "updated": "2026-12-29T09:50:03.450591Z",
+  "updated": "2026-12-29T17:40:08.403505Z",
   "news": [
     {
-      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "title": "UK 'can't support' US strikes on Cuba, says Burnham",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfba/live/dd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg"
+      "desc": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
+      "link": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20f2/live/386033c0-0381-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+      "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
-      "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2702/live/5ac16270-0365-11f2-83aa-1be806eb3ef7.jpg"
+      "desc": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+      "link": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6830/live/1bec0c70-039d-11f2-95fd-433a5331e6e7.jpg"
+    },
+    {
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+      "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "Discount retailer Poundstretcher on brink of administration",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+      "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg"
     },
     {
       "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
@@ -26,12 +42,28 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b7c/live/559ae600-02ce-11f2-abcf-c1c05d62fe1b.jpg"
     },
     {
-      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "title": "Harry Potter series reaches 46.8m global viewers, HBO owners say",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
-      "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2999/live/2ef568d0-02e8-11f2-b462-6bbda1ac84cb.jpg"
+      "desc": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.",
+      "link": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99e8/live/e3199b20-03a5-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edc0/live/8d1ce5a0-038d-11f2-961e-b970dd85c568.jpg"
+    },
+    {
+      "title": "Tribute to dad stabbed outside home on Christmas Day",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "David Edwards, known as Eddie, was trying to intervene in a disturbance outside his home, police say.",
+      "link": "https://www.bbc.co.uk/news/articles/crd6653ew5eno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a04f/live/d237dcf0-039a-11f2-961e-b970dd85c568.jpg"
     },
     {
       "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
@@ -39,63 +71,31 @@
       "kicker": "Top news",
       "desc": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
       "link": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4db3/live/65c41b00-fee6-11f1-b462-6bbda1ac84cb.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0aaa/live/d25d2d20-0377-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Special educational needs reform rollout 'patchy', minister says",
+      "title": "England crumble to huge defeat in second Test",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Councils say a \"chronic short supply\" of speech and language therapists could undermine the plans.",
-      "link": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e0ee/live/9fa516c0-036a-11f2-857b-116d6e26972c.jpg"
+      "desc": "England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f51c/live/bae8ef10-0388-11f2-961e-b970dd85c568.jpg"
     },
     {
-      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-      "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e8c/live/11fef7b0-033c-11f2-b462-6bbda1ac84cb.jpg"
+      "desc": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+      "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "title": "US strike on Havana in maps and images",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Hasina\u2019s failed homecoming exposes India\u2019s risky bet on the Awami League and strains ties with Dhaka.",
-      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1268/live/8bb72370-0332-11f2-8a55-734c9608dc39.jpg"
-    },
-    {
-      "title": "Sir Tony Robinson to join EastEnders for special appearance",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.",
-      "link": "https://www.bbc.co.uk/news/articles/c65yyv74y2vqo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/541b/live/9195c460-035d-11f2-9be6-b5cb8e75fff2.png"
-    },
-    {
-      "title": "One of the few dogs in the world to wear contact lenses qualifies for Crufts",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Working bearded collie Shahla was facing retirement three years ago, now she's competing at Crufts.",
-      "link": "https://www.bbc.co.uk/news/articles/ck0jxxxdny65o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb2e/live/4cf5c540-0357-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "title": "'It's bombs, not thunder': Cubans at home and abroad react",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
-      "link": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dad/live/46771130-02d3-11f2-abcf-c1c05d62fe1b.jpg"
-    },
-    {
-      "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
-      "link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e00f/live/9efd5c20-0309-11f2-857b-116d6e26972c.jpg"
+      "desc": "Satellite images showed at least one building had been almost entirely destroyed.",
+      "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d27d/live/b94dfc60-038b-11f2-961e-b970dd85c568.jpg"
     }
   ],
   "trending": [
@@ -121,13 +121,6 @@
       "image": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg"
     },
     {
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Ho",
-      "image": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg"
-    },
-    {
       "title": "Digger",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
@@ -149,6 +142,13 @@
       "image": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
     },
     {
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Ho",
+      "image": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg"
+    },
+    {
       "title": "Ghost Soldier",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
@@ -163,11 +163,11 @@
       "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
     },
     {
-      "title": "Ray Gunn",
+      "title": "Focker In-Law",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia s",
-      "image": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg"
+      "desc": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, fat",
+      "image": "https://image.tmdb.org/t/p/w500/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg"
     }
   ],
   "photos": [
