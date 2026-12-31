@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T15:34:32.923685Z",
+  "updated": "2026-12-31T21:41:13.498219Z",
   "news": [
     {
       "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
@@ -7,23 +7,23 @@
       "kicker": "Top news",
       "desc": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
       "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f470/live/ad91b410-0526-11f2-857b-116d6e26972c.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "title": "'This is no way to live': Cubans call for change after US strikes",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg"
+      "desc": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
+      "link": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/626c/live/751cedf0-0541-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "title": "Child killer Mary Bell has died",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-      "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg"
+      "desc": "Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.",
+      "link": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5176/live/cf7977f0-0555-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
       "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
@@ -39,26 +39,18 @@
       "kicker": "Top news",
       "desc": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
       "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2794/live/055fd330-0508-11f2-b462-6bbda1ac84cb.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg"
+      "desc": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg"
     },
     {
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
-    },
-    {
-      "title": "Family pay tribute to 'fearless' mother found dead in Dulwich home",
+      "title": "Mother found dead at Dulwich home helped women flee violence, family say",
       "sub": "News",
       "kicker": "Top news",
       "desc": "Melanie Carew's family say she \"always believed in the best of people\", after her death on Monday.",
@@ -66,28 +58,36 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33ff/live/f691f330-0433-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-      "title": "Teen dies and eight in hospital after Dudley car and bus crash",
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.",
-      "link": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c69/live/1f0e3810-051e-11f2-8926-5b8e201ee494.png"
+      "desc": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png"
     },
     {
-      "title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-      "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e568/live/f3333160-04ef-11f2-b114-f7f97bf34b2c.jpg"
+      "desc": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-      "title": "The dogs that survived a house of 'horror' and found loving homes",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry.",
-      "link": "https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbdd/live/786b1100-febe-11f1-b629-6b90790b66f4.jpg"
+      "desc": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
+    },
+    {
+      "title": "Wildcats breed in England for first time in a century",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The critically endangered species has been spotted after being released in Somerset in 2025.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd09/live/092ecb80-030b-11ef-9925-2d623391649b.png"
     },
     {
       "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
@@ -104,7 +104,7 @@
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "image": "https://image.tmdb.org/t/p/w500/hMotqODyfCeyKCgZSrjAskZ10zt.jpg"
+      "image": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg"
     },
     {
       "title": "Dune: Part Three",
