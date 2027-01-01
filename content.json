@@ -1,6 +1,22 @@
 {
-  "updated": "2027-01-01T18:03:08.595617Z",
+  "updated": "2027-01-01T23:56:08.526559Z",
   "news": [
+    {
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "title": "Storm Eric brings snow and ice for parts of the UK",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
+      "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb3b/live/1c4d96f0-061a-11f2-9cac-438565e350c9.jpg"
+    },
     {
       "title": "Energy bills rise for millions as price cap jumps by 26%",
       "sub": "News",
@@ -10,12 +26,20 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg"
     },
     {
-      "title": "Watch: BBC reports from inside Havana shipyard targeted by US strikes",
+      "title": "Inside the Havana shipyard targeted by US strikes",
       "sub": "News",
       "kicker": "Top news",
       "desc": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
       "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png"
+    },
+    {
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg"
     },
     {
       "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
@@ -26,36 +50,20 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
-      "title": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
+      "title": "Nigel Farage marries long-term partner Laure Ferrari",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The Ukrainian military says six civilians have been killed since the 48-hour truce began on Wednesday evening.",
+      "desc": "The couple have been in a relationship for a number of years but had not previously announced their engagement.",
+      "link": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72a4/live/aa5127d0-0612-11f2-9442-7bcd45367936.jpg"
+    },
+    {
+      "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Air raid alerts are sounding again in Kyiv after the 48-hour ceasefire ended.",
       "link": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6375/live/de3e7360-05de-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-      "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg"
-    },
-    {
-      "title": "In pictures: World rings in new year with spectacular celebrations",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-      "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e674/live/332ccd50-05cf-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
     },
     {
       "title": "Teen dies after car carrying seven people crashes",
@@ -66,28 +74,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49d9/live/6bab9d60-05e7-11f2-a858-81abf425c28e.jpg"
     },
     {
-      "title": "Lifelong smoking ban for under-18s starts in UK",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.",
-      "link": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e723/live/6b5bc150-03c6-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "Man arrested over attempted rape of girl, 14",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.",
-      "link": "https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/184a/live/b0d59df0-05f6-11f2-9482-1fe8b740ebf2.jpg"
-    },
-    {
-      "title": "Louie P\u00e9rez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
-      "link": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a784/live/b840a050-05d6-11f2-8284-810c579fb08b.jpg"
+      "desc": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
     },
     {
       "title": "As war drags on, what are Russians' hopes and fears for 2027?",
@@ -96,6 +88,14 @@
       "desc": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
       "link": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f20/live/4f775550-05ef-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+      "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e674/live/332ccd50-05cf-11f2-857b-116d6e26972c.jpg"
     }
   ],
   "trending": [
@@ -104,7 +104,7 @@
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "image": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg"
+      "image": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg"
     },
     {
       "title": "Dune: Part Three",
@@ -135,18 +135,18 @@
       "image": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
     },
     {
-      "title": "The Odyssey",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront th",
-      "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
-    },
-    {
       "title": "Ebenezer",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Ye",
       "image": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg"
+    },
+    {
+      "title": "The Odyssey",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront th",
+      "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
     },
     {
       "title": "Werwulf",
