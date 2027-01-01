@@ -1,16 +1,16 @@
 {
-  "updated": "2027-01-01T02:22:28.627804Z",
+  "updated": "2027-01-01T09:59:29.852679Z",
   "news": [
     {
       "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+      "desc": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
       "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc52/live/d055a950-0564-11f2-83aa-1be806eb3ef7.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14d4/live/be93ab60-05a8-11f2-8af9-4b6c6cc2187e.jpg"
     },
     {
-      "title": "Energy bills rise for millions as new price cap kicks in",
+      "title": "Energy bills rise for millions as higher prices kick in",
       "sub": "News",
       "kicker": "Top news",
       "desc": "Costs are going up by 26% but more than 20 million households will receive a one-off \u00a3100 payment.",
@@ -18,20 +18,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26a8/live/2dec95f0-0449-11f2-b2f2-99ab563de293.jpg"
     },
     {
-      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg"
-    },
-    {
-      "title": "Child killer Mary Bell has died",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.",
-      "link": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5176/live/cf7977f0-0555-11f2-83aa-1be806eb3ef7.jpg"
+      "desc": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+      "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9420/live/44911d40-05bf-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
       "title": "Lifelong smoking ban for under-18s starts in UK",
@@ -40,6 +32,14 @@
       "desc": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.",
       "link": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e723/live/6b5bc150-03c6-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "Two arrested after man dies in Slough triple stabbing",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66fa/live/bbcf3dc0-05b4-11f2-b3ed-6d760572a643.png"
     },
     {
       "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
@@ -58,6 +58,14 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
     },
     {
+      "title": "Child killer Mary Bell has died",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.",
+      "link": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5176/live/cf7977f0-0555-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
       "title": "'They only want change' - One Cuban's hope for the future of the island",
       "sub": "News",
       "kicker": "Top news",
@@ -66,36 +74,28 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5bb/live/70729100-0547-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-      "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg"
+      "desc": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg"
     },
     {
-      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+      "title": "The Who to return with first album in nearly eight years in 2027",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
-      "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg"
+      "desc": "Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.",
+      "link": "https://www.bbc.co.uk/news/articles/cmqll2v049xvo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a71d/live/88e2b5a0-05c2-11f2-a0fd-d55129ceb920.jpg"
     },
     {
-      "title": "Murder arrest as Battersea stab victim named",
+      "title": "Weekly quiz: Which famous location does this puppy call his new home?",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The victim has been named as Jason Ellington. He was found with stab wounds in  Battersea.",
-      "link": "https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31d7/live/c43f45a0-0437-11f2-867a-3f6d23f2a099.jpg"
-    },
-    {
-      "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.",
-      "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ba4/live/51cc2870-0447-11f2-83aa-1be806eb3ef7.png"
+      "desc": "How much attention did you pay to what happened in the world over the past seven days?",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyw01jx87o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d683/live/292f6280-053a-11f2-83aa-1be806eb3ef7.jpg"
     }
   ],
   "trending": [
@@ -128,13 +128,6 @@
       "image": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg"
     },
     {
-      "title": "Ebenezer",
-      "sub": "2026 \u00b7 Movie",
-      "kicker": "Trending",
-      "desc": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Ye",
-      "image": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg"
-    },
-    {
       "title": "Spider-Man: Brand New Day",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
@@ -149,11 +142,11 @@
       "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
     },
     {
-      "title": "Ghost Soldier",
+      "title": "Ebenezer",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "Henry \u201cFitz\u201d Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation ",
-      "image": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg"
+      "desc": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Ye",
+      "image": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg"
     },
     {
       "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
@@ -161,6 +154,13 @@
       "kicker": "Trending",
       "desc": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Ho",
       "image": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg"
+    },
+    {
+      "title": "Ghost Soldier",
+      "sub": "2026 \u00b7 Movie",
+      "kicker": "Trending",
+      "desc": "Henry \u201cFitz\u201d Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation ",
+      "image": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg"
     },
     {
       "title": "Werwulf",
