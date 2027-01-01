@@ -1,29 +1,69 @@
 {
-  "updated": "2027-01-01T09:59:29.852679Z",
+  "updated": "2027-01-01T18:03:08.595617Z",
   "news": [
     {
-      "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
-      "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14d4/live/be93ab60-05a8-11f2-8af9-4b6c6cc2187e.jpg"
-    },
-    {
-      "title": "Energy bills rise for millions as higher prices kick in",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Costs are going up by 26% but more than 20 million households will receive a one-off \u00a3100 payment.",
+      "desc": "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales",
       "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26a8/live/2dec95f0-0449-11f2-b2f2-99ab563de293.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg"
     },
     {
-      "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+      "title": "Watch: BBC reports from inside Havana shipyard targeted by US strikes",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
-      "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9420/live/44911d40-05bf-11f2-b462-6bbda1ac84cb.jpg"
+      "desc": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png"
+    },
+    {
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "title": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "The Ukrainian military says six civilians have been killed since the 48-hour truce began on Wednesday evening.",
+      "link": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6375/live/de3e7360-05de-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg"
+    },
+    {
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+      "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e674/live/332ccd50-05cf-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
+    },
+    {
+      "title": "Teen dies after car carrying seven people crashes",
+      "sub": "News",
+      "kicker": "Top news",
+      "desc": "Police make five arrests in connection with the crash in the early hours of New Year's Day.",
+      "link": "https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49d9/live/6bab9d60-05e7-11f2-a858-81abf425c28e.jpg"
     },
     {
       "title": "Lifelong smoking ban for under-18s starts in UK",
@@ -34,68 +74,28 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e723/live/6b5bc150-03c6-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Two arrested after man dies in Slough triple stabbing",
+      "title": "Man arrested over attempted rape of girl, 14",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66fa/live/bbcf3dc0-05b4-11f2-b3ed-6d760572a643.png"
+      "desc": "A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.",
+      "link": "https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/184a/live/b0d59df0-05f6-11f2-9482-1fe8b740ebf2.jpg"
     },
     {
-      "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
+      "title": "Louie P\u00e9rez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.",
-      "link": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9509/live/bf008420-053e-11f2-857b-116d6e26972c.jpg"
+      "desc": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
+      "link": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a784/live/b840a050-05d6-11f2-8284-810c579fb08b.jpg"
     },
     {
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "title": "As war drags on, what are Russians' hopes and fears for 2027?",
       "sub": "News",
       "kicker": "Top news",
-      "desc": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
-    },
-    {
-      "title": "Child killer Mary Bell has died",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.",
-      "link": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5176/live/cf7977f0-0555-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "title": "'They only want change' - One Cuban's hope for the future of the island",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the count",
-      "link": "https://www.bbc.co.uk/news/videos/c6j99epwepd4o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5bb/live/70729100-0547-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg"
-    },
-    {
-      "title": "The Who to return with first album in nearly eight years in 2027",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.",
-      "link": "https://www.bbc.co.uk/news/articles/cmqll2v049xvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a71d/live/88e2b5a0-05c2-11f2-a0fd-d55129ceb920.jpg"
-    },
-    {
-      "title": "Weekly quiz: Which famous location does this puppy call his new home?",
-      "sub": "News",
-      "kicker": "Top news",
-      "desc": "How much attention did you pay to what happened in the world over the past seven days?",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyw01jx87o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d683/live/292f6280-053a-11f2-83aa-1be806eb3ef7.jpg"
+      "desc": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
+      "link": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f20/live/4f775550-05ef-11f2-b462-6bbda1ac84cb.jpg"
     }
   ],
   "trending": [
@@ -104,7 +104,7 @@
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
       "desc": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "image": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg"
+      "image": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg"
     },
     {
       "title": "Dune: Part Three",
@@ -149,11 +149,11 @@
       "image": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg"
     },
     {
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "title": "Werwulf",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Ho",
-      "image": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg"
+      "desc": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moo",
+      "image": "https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg"
     },
     {
       "title": "Ghost Soldier",
@@ -163,11 +163,11 @@
       "image": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg"
     },
     {
-      "title": "Werwulf",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "sub": "2026 \u00b7 Movie",
       "kicker": "Trending",
-      "desc": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moo",
-      "image": "https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg"
+      "desc": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Ho",
+      "image": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg"
     }
   ],
   "photos": [
